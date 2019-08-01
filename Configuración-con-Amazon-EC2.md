@@ -3,7 +3,7 @@ Si ya se ha inscrito en Amazon Web Services (AWS), puede comenzar a utilizar Ama
 Si todavía no se ha inscrito en AWS, o si necesita asistencia para lanzar la primera instancia, realice las siguientes tareas para prepararse para utilizar Amazon EC2:
 
 1. [Inscripción en AWS](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#inscripci%C3%B3n-en-aws)
-2. Creación de un usuario de IAM
+2. [Creación de un usuario de IAM](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#creaci%C3%B3n-de-un-usuario-de-iam)
 3. Creación de un par de claves
 4. Crear una nube virtual privada (VPC)
 5. Creación de un grupo de seguridad
