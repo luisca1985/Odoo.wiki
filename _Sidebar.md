@@ -1,5 +1,5 @@
 * [Configuración con Amazon EC2](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2)
-  * [Crear cuenta de AWS](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#crear-cuenta-de-aws)
+  * [Inscripción en AWS](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#crear-cuenta-de-aws)
   * [Conexión con la instancia de Linux](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#conexi%C3%B3n-con-la-instancia-de-linux)
     * [Cliente SSH](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#cliente-ssh)
       * [Requisitos previos](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#requisitos-previos)
