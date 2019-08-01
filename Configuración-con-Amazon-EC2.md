@@ -30,6 +30,64 @@ Anote su número de cuenta de AWS porque lo necesitará en la siguiente tarea.
 
 # Creación de un usuario de IAM
 
+Cuando obtenga acceso a los servicios de AWS, como Amazon EC2, debe proporcionar las credenciales para que estos puedan determinar si tiene permiso de acceso a sus recursos. La consola requiere que especifique la contraseña. Puede crear claves de acceso para su cuenta de AWS para tener acceso a la interfaz de línea de comandos o API. No obstante, no recomendamos que tenga acceso a AWS con las credenciales de su cuenta de AWS; es mejor que utilice AWS Identity and Access Management (IAM) en su lugar. Cree un usuario de IAM y añádalo a un grupo de IAM con permisos administrativos, o conceda al usuario permisos administrativos. A continuación, puede tener acceso a AWS mediante una dirección URL especial y las credenciales del usuario de IAM.
+
+Si se ha inscrito en AWS, pero no ha creado un usuario de IAM para usted, puede crearlo en la consola de IAM. Si no está familiarizado con el uso de la consola, consulte [Trabajar con la Consola de administración de AWS](https://docs.aws.amazon.com/es_es/awsconsolehelpdocs/latest/gsg/getting-started.html) para obtener una visión general.
+
+Para crearse usted mismo un usuario administrador y agregarlo a un grupo de administradores (consola)
+
+1. Utilice la dirección de correo electrónico y la contraseña de su cuenta de AWS para iniciar sesión como _[Usuario de la cuenta raíz de AWS](https://docs.aws.amazon.com/es_es/IAM/latest/UserGuide/id_root-user.html)_ en la consola de IAM en https://console.aws.amazon.com/iam/.
+
+**nota**
+
+Le recomendamos que siga la práctica recomendada de utilizar el usuario de IAM **Administrator** como se indica a continuación y guardar de forma segura las credenciales de usuario raíz. Inicie sesión como usuario raíz únicamente para realizar algunas [tareas de administración de servicios y de cuentas](https://docs.aws.amazon.com/es_es/general/latest/gr/aws_tasks-that-require-root.html).
+
+2. En el panel de navegación, elija **Users (Usuarios)** y, a continuación, elija **Add user (Añadir usuario)**.
+
+3. En **User name (Nombre de usuario)**, escriba **Administrator**.
+
+Marque la casilla situada junto a Consola de administración de AWS access (Acceso a la Consola de administración de AWS). A continuación, seleccione Custom password (Contraseña personalizada) y luego escriba la nueva contraseña en el cuadro de texto.
+
+(Opcional) De forma predeterminada, AWS requiere al nuevo usuario que cree una nueva contraseña la primera vez que inicia sesión. Puede quitar la marca de selección de la casilla de verificación situada junto a User must create a new password at next sign-in (El usuario debe crear una nueva contraseña en el siguiente inicio de sesión) para permitir al nuevo usuario restablecer su contraseña después de iniciar sesión.
+
+Elija Next: Permissions.
+
+En Set permissions (Establecer persmisos), elija Add user to group (Añadir usuario a grupo).
+
+Elija Create group (Crear grupo).
+
+En el cuadro de diálogo Create group (Crear grupo), en Group name (Nombre del grupo) escriba Administrators.
+
+Elija Filter policies (Filtrar políticas) y, a continuación, seleccione AWS managed -job function (Función de trabajo administrada por AWS) para filtrar el contenido de la tabla.
+
+En la lista de políticas, active la casilla de verificación AdministratorAccess. A continuación, elija Create group (Crear grupo).
+
+nota
+
+Debe activar el acceso de usuarios y roles de IAM a Facturación para poder utilizar la los permisos AdministratorAccess para el acceso a la consola de AWS Billing and Cost Management. Para ello, siga las instrucciones que se indican en el paso 1 del tutorial sobre cómo delegar el acceso a la consola de facturación.
+
+Retroceda a la lista de grupos y active la casilla de verificación del nuevo grupo. Elija Refresh si es necesario para ver el grupo en la lista.
+
+Elija Next: Tags (Siguiente: Etiquetas).
+
+(Opcional) Añadir metadatos al rol asociando las etiquetas como pares de clave-valor. Para obtener más información sobre el uso de etiquetas en IAM, consulte Etiquetado de entidades de IAM en la Guía del usuario de IAM.
+
+Elija Next: Review para ver la lista de suscripciones a grupos que se van a añadir al nuevo usuario. Cuando esté listo para continuar, elija Create user (Crear usuario).
+
+Puede usar este mismo proceso para crear más grupos y usuarios y para conceder a los usuarios acceso a los recursos de la cuenta de AWS. Para obtener información sobre cómo usar las políticas que restringen los permisos de los usuarios a recursos de AWS específicos, consulte Administración de acceso y Políticas de ejemplo.
+
+Para iniciar sesión como este nuevo usuario de IAM, cierre la sesión de la consola de AWS y después utilice la siguiente dirección URL, donde su_id_de_cuenta_de_aws es su número de cuenta de AWS sin los guiones (por ejemplo, si su número de cuenta de AWS es 1234-5678-9012, su ID de cuenta de AWS será 123456789012):
+
+https://your_aws_account_id.signin.aws.amazon.com/console/
+Especifique el nombre de usuario de IAM (no su dirección de correo electrónico) y la contraseña que acaba de crear. Cuando haya iniciado sesión, en la barra de navegación se mostrará "su_nombre_de_usuario @ su_id_de_cuenta_de_aws".
+
+Si no desea que la dirección URL de la página de inicio de sesión contenga el ID de su cuenta de AWS, puede crear un alias de cuenta. En la consola de IAM, elija Dashboard (Panel) en el panel de navegación. En el panel, elija Customize (Personalizar) y especifique un alias, como el nombre de su empresa. Para iniciar sesión después de crear un alias de cuenta, use la siguiente dirección URL:
+
+https://your_account_alias.signin.aws.amazon.com/console/
+Para verificar el enlace de inicio de sesión de los usuarios de IAM de su cuenta, abra la consola de y compruebe el el enlace de inicio de sesión de los usuarios de IAM en el panel.
+
+Para obtener más información acerca de IAM, consulte IAM y Amazon EC2.
+
 # Conexión con la instancia de Linux
 Conéctese a las instancias de Linux que lanzó y transfiera archivos entre el equipo local y la instancia.
 
