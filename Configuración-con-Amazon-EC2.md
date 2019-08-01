@@ -66,11 +66,11 @@ Le recomendamos que siga la práctica recomendada de utilizar el usuario de IAM 
 
 Debe activar el acceso de usuarios y roles de IAM a Facturación para poder utilizar la los permisos **AdministratorAccess** para el acceso a la consola de AWS Billing and Cost Management. Para ello, siga las instrucciones que se indican en el [paso 1 del tutorial sobre cómo delegar el acceso a la consola de facturación](https://docs.aws.amazon.com/es_es/IAM/latest/UserGuide/tutorial_billing.html).
 
-Retroceda a la lista de grupos y active la casilla de verificación del nuevo grupo. Elija Refresh si es necesario para ver el grupo en la lista.
+12. Retroceda a la lista de grupos y active la casilla de verificación del nuevo grupo. Elija **Refresh** si es necesario para ver el grupo en la lista.
 
-Elija Next: Tags (Siguiente: Etiquetas).
+13. Elija **Next: Tags (Siguiente: Etiquetas)**.
 
-(Opcional) Añadir metadatos al rol asociando las etiquetas como pares de clave-valor. Para obtener más información sobre el uso de etiquetas en IAM, consulte Etiquetado de entidades de IAM en la Guía del usuario de IAM.
+14. (Opcional) Añadir metadatos al rol asociando las etiquetas como pares de clave-valor. Para obtener más información sobre el uso de etiquetas en IAM, consulte Etiquetado de entidades de IAM en la Guía del usuario de IAM.
 
 Elija Next: Review para ver la lista de suscripciones a grupos que se van a añadir al nuevo usuario. Cuando esté listo para continuar, elija Create user (Crear usuario).
 
