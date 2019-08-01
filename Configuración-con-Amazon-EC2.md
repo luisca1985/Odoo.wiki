@@ -46,25 +46,25 @@ Le recomendamos que siga la práctica recomendada de utilizar el usuario de IAM 
 
 3. En **User name (Nombre de usuario)**, escriba **Administrator**.
 
-Marque la casilla situada junto a Consola de administración de AWS access (Acceso a la Consola de administración de AWS). A continuación, seleccione Custom password (Contraseña personalizada) y luego escriba la nueva contraseña en el cuadro de texto.
+4. Marque la casilla situada junto a **Consola de administración de AWS access (Acceso a la Consola de administración de AWS)**. A continuación, seleccione **Custom password (Contraseña personalizada)** y luego escriba la nueva contraseña en el cuadro de texto.
 
-(Opcional) De forma predeterminada, AWS requiere al nuevo usuario que cree una nueva contraseña la primera vez que inicia sesión. Puede quitar la marca de selección de la casilla de verificación situada junto a User must create a new password at next sign-in (El usuario debe crear una nueva contraseña en el siguiente inicio de sesión) para permitir al nuevo usuario restablecer su contraseña después de iniciar sesión.
+5. (Opcional) De forma predeterminada, AWS requiere al nuevo usuario que cree una nueva contraseña la primera vez que inicia sesión. Puede quitar la marca de selección de la casilla de verificación situada junto a **User must create a new password at next sign-in (El usuario debe crear una nueva contraseña en el siguiente inicio de sesión)** para permitir al nuevo usuario restablecer su contraseña después de iniciar sesión.
 
-Elija Next: Permissions.
+6. Elija **Next: Permissions**.
 
-En Set permissions (Establecer persmisos), elija Add user to group (Añadir usuario a grupo).
+7. En **Set permissions (Establecer persmisos)**, elija **Add user to group (Añadir usuario a grupo)**.
 
-Elija Create group (Crear grupo).
+8. Elija **Create group (Crear grupo)*.
 
-En el cuadro de diálogo Create group (Crear grupo), en Group name (Nombre del grupo) escriba Administrators.
+9. En el cuadro de diálogo **Create group (Crear grupo)**, en **Group name (Nombre del grupo)** escriba **Administrators**.
 
-Elija Filter policies (Filtrar políticas) y, a continuación, seleccione AWS managed -job function (Función de trabajo administrada por AWS) para filtrar el contenido de la tabla.
+10. Elija **Filter policies (Filtrar políticas)** y, a continuación, seleccione **AWS managed -job function (Función de trabajo administrada por AWS)** para filtrar el contenido de la tabla.
 
-En la lista de políticas, active la casilla de verificación AdministratorAccess. A continuación, elija Create group (Crear grupo).
+11. En la lista de políticas, active la casilla de verificación **AdministratorAccess**. A continuación, elija **Create group (Crear grupo)**.
 
-nota
+**nota**
 
-Debe activar el acceso de usuarios y roles de IAM a Facturación para poder utilizar la los permisos AdministratorAccess para el acceso a la consola de AWS Billing and Cost Management. Para ello, siga las instrucciones que se indican en el paso 1 del tutorial sobre cómo delegar el acceso a la consola de facturación.
+Debe activar el acceso de usuarios y roles de IAM a Facturación para poder utilizar la los permisos **AdministratorAccess** para el acceso a la consola de AWS Billing and Cost Management. Para ello, siga las instrucciones que se indican en el [paso 1 del tutorial sobre cómo delegar el acceso a la consola de facturación](https://docs.aws.amazon.com/es_es/IAM/latest/UserGuide/tutorial_billing.html).
 
 Retroceda a la lista de grupos y active la casilla de verificación del nuevo grupo. Elija Refresh si es necesario para ver el grupo en la lista.
 
