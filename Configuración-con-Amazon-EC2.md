@@ -2,19 +2,33 @@ Si ya se ha inscrito en Amazon Web Services (AWS), puede comenzar a utilizar Ama
 
 Si todavía no se ha inscrito en AWS, o si necesita asistencia para lanzar la primera instancia, realice las siguientes tareas para prepararse para utilizar Amazon EC2:
 
-Inscripción en AWS
-
-Creación de un usuario de IAM
-
-Creación de un par de claves
-
-Crear una nube virtual privada (VPC)
-
-Creación de un grupo de seguridad
+1. [Inscripción en AWS](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#inscripci%C3%B3n-en-aws)
+2. Creación de un usuario de IAM
+3. Creación de un par de claves
+4. Crear una nube virtual privada (VPC)
+5. Creación de un grupo de seguridad
 
 # Inscripción en AWS
 
+Al inscribirse en Amazon Web Services (AWS), su cuenta de AWS se inscribe automáticamente en todos los servicios de AWS, incluido Amazon EC2. Solo se le cobrará por los servicios que utilice.
+
+Con Amazon EC2 paga únicamente por lo que usa. Si es cliente nuevo de AWS, puede comenzar con Amazon EC2 de forma gratuita. Para obtener más información, consulte [Capa gratuita de AWS](https://aws.amazon.com/es/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc).
+
+Si ya dispone de una cuenta de AWS, pase a la siguiente tarea. Si no dispone de una cuenta de AWS, utilice el siguiente procedimiento para crear una.
+
+**Para crear una cuenta de AWS**
+
+Abra https://portal.aws.amazon.com/billing/signup.
+
+Siga las instrucciones en línea.
+
+Parte del procedimiento de inscripción consiste en recibir una llamada telefónica e indicar un código de verificación en el teclado del teléfono.
+
+Anote su número de cuenta de AWS porque lo necesitará en la siguiente tarea.
+
 [Ver video](http://youtu.be/iUyZxiTv8hM)
+
+# Creación de un usuario de IAM
 
 # Conexión con la instancia de Linux
 Conéctese a las instancias de Linux que lanzó y transfiera archivos entre el equipo local y la instancia.
