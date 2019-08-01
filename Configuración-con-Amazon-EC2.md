@@ -76,19 +76,22 @@ Debe activar el acceso de usuarios y roles de IAM a Facturación para poder util
 
 Puede usar este mismo proceso para crear más grupos y usuarios y para conceder a los usuarios acceso a los recursos de la cuenta de AWS. Para obtener información sobre cómo usar las políticas que restringen los permisos de los usuarios a recursos de AWS específicos, consulte [Administración de acceso](https://docs.aws.amazon.com/es_es/IAM/latest/UserGuide/access.html) y [Políticas de ejemplo](https://docs.aws.amazon.com/es_es/IAM/latest/UserGuide/access_policies_examples.html).
 
-Para iniciar sesión como este nuevo usuario de IAM, cierre la sesión de la consola de AWS y después utilice la siguiente dirección URL, donde su_id_de_cuenta_de_aws es su número de cuenta de AWS sin los guiones (por ejemplo, si su número de cuenta de AWS es 1234-5678-9012, su ID de cuenta de AWS será 123456789012):
+Para iniciar sesión como este nuevo usuario de IAM, cierre la sesión de la consola de AWS y después utilice la siguiente dirección URL, donde _su_id_de_cuenta_de_aws_ es su número de cuenta de AWS sin los guiones (por ejemplo, si su número de cuenta de AWS es 1234-5678-9012, su ID de cuenta de AWS será 123456789012):
 
-https://your_aws_account_id.signin.aws.amazon.com/console/
-Especifique el nombre de usuario de IAM (no su dirección de correo electrónico) y la contraseña que acaba de crear. Cuando haya iniciado sesión, en la barra de navegación se mostrará "su_nombre_de_usuario @ su_id_de_cuenta_de_aws".
+`https://your_aws_account_id.signin.aws.amazon.com/console/`
 
-Si no desea que la dirección URL de la página de inicio de sesión contenga el ID de su cuenta de AWS, puede crear un alias de cuenta. En la consola de IAM, elija Dashboard (Panel) en el panel de navegación. En el panel, elija Customize (Personalizar) y especifique un alias, como el nombre de su empresa. Para iniciar sesión después de crear un alias de cuenta, use la siguiente dirección URL:
+Especifique el nombre de usuario de IAM (no su dirección de correo electrónico) y la contraseña que acaba de crear. Cuando haya iniciado sesión, en la barra de navegación se mostrará "_su_nombre_de_usuario @ su_id_de_cuenta_de_aws_".
 
-https://your_account_alias.signin.aws.amazon.com/console/
-Para verificar el enlace de inicio de sesión de los usuarios de IAM de su cuenta, abra la consola de y compruebe el el enlace de inicio de sesión de los usuarios de IAM en el panel.
+Si no desea que la dirección URL de la página de inicio de sesión contenga el ID de su cuenta de AWS, puede crear un alias de cuenta. En la consola de IAM, elija **Dashboard (Panel)** en el panel de navegación. En el panel, elija **Customize (Personalizar)** y especifique un alias, como el nombre de su empresa. Para iniciar sesión después de crear un alias de cuenta, use la siguiente dirección URL:
 
-Para obtener más información acerca de IAM, consulte IAM y Amazon EC2.
+`https://your_account_alias.signin.aws.amazon.com/console/`
+
+Para verificar el enlace de inicio de sesión de los usuarios de IAM de su cuenta, abra la consola de y compruebe **el enlace de inicio de sesión de los usuarios de IAM** en el panel.
+
+Para obtener más información acerca de IAM, consulte [IAM y Amazon EC2](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/UsingIAM.html#intro-to-iam).
 
 # Conexión con la instancia de Linux
+
 Conéctese a las instancias de Linux que lanzó y transfiera archivos entre el equipo local y la instancia.
 
 ## Cliente SSH
