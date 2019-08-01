@@ -18,3 +18,4 @@ Antes de conectarse a la instancia de Linux, se deben completar los siguientes r
 
 * **Verifique los requisitos previos generales para conectarse a la instancia.** Para obtener más información, consulte [Requisitos previos generales para conexión a la instancia](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/connection-prereqs.html).
 * **Instale un cliente SSH en el equipo local.** Su equipo local muy probablemente tiene un cliente SSH instalado de forma predeterminada. Puede comprobar si tiene un cliente SSH escribiendo ssh en la línea de comandos. Si su equipo local no reconoce el comando, puede instalar un cliente SSH. Para obtener información sobre la instalación de un cliente SSH en Linux o macOS X, consulte http://www.openssh.com.
+
