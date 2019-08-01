@@ -1,7 +1,23 @@
+Si ya se ha inscrito en Amazon Web Services (AWS), puede comenzar a utilizar Amazon EC2 de inmediato. Puede abrir la consola de Amazon EC2, elegir Launch Instance (Lanzar instancia) y seguir los pasos del asistente de lanzamiento para lanzar la primera instancia.
+
+Si todavía no se ha inscrito en AWS, o si necesita asistencia para lanzar la primera instancia, realice las siguientes tareas para prepararse para utilizar Amazon EC2:
+
+Inscripción en AWS
+
+Creación de un usuario de IAM
+
+Creación de un par de claves
+
+Crear una nube virtual privada (VPC)
+
+Creación de un grupo de seguridad
+
 # Crear cuenta de AWS
 [Ver video](http://youtu.be/iUyZxiTv8hM)
+
 # Conexión con la instancia de Linux
 Conéctese a las instancias de Linux que lanzó y transfiera archivos entre el equipo local y la instancia.
+
 ## Cliente SSH
 [Conexión a la instancia de Linux mediante SSH](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html)
 
