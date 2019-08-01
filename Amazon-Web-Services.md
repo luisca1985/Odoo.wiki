@@ -4,3 +4,7 @@
 Conéctese a las instancias de Linux que lanzó y transfiera archivos entre el equipo local y la instancia.
 ## Cliente SSH
 [Conexión a la instancia de Linux mediante SSH](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html)
+Las siguientes instrucciones explican cómo conectarse a la instancia mediante un cliente SSH. Si aparece un error al intentar conectarse a la instancia, consulte [Solución de problemas con la conexión a la instancia](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html).
+Después de lanzar la instancia, puede conectarse a ella y usarla como si fuera un equipo.
+  nota
+  Una vez lanzada la instancia, pueden transcurrir unos minutos hasta que esté lista para conectarse. Compruebe que la instancia ha superado las comprobaciones de estado. Puede ver esta información en la columna Status Checks de la página Instances.
