@@ -90,6 +90,69 @@ Para verificar el enlace de inicio de sesión de los usuarios de IAM de su cuent
 
 Para obtener más información acerca de IAM, consulte [IAM y Amazon EC2](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/UsingIAM.html#intro-to-iam).
 
+# Creación de un par de claves
+
+AWS utiliza una criptografía de clave pública para proteger la información de acceso de la instancia. Una instancia de Linux no tiene contraseñas; en su lugar, se utiliza un par de claves para iniciar sesión en su instancia de manera segura. Usted especifica el nombre del par de claves cuando lanza la instancia, luego proporciona la clave privada cuando inicia sesión con SSH.
+
+Si aún no ha creado un par de claves, puede crear uno con la consola de Amazon EC2. Recuerde que si pretende lanzar instancias en varias regiones deberá crear un par de claves en cada una de ellas. Para obtener más información acerca de las regiones, consulte [Regiones y zonas de disponibilidad](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/using-regions-availability-zones.html).
+
+**Para crear un par de claves**
+
+1. Inicie sesión en AWS con la URL que ha creado en la sección anterior.
+
+2. Desde el panel de AWS, elija **EC2** para abrir la consola de Amazon EC2.
+
+3. En la barra de navegación, seleccione una región para el par de claves. Puede seleccionar cualquier región disponible, independientemente de su ubicación. Sin embargo, los pares de claves son específicos de una región; por ejemplo, si tiene pensado lanzar una instancia en Región EE.UU Este (Ohio), debe crear un par de claves para la instancia en Región EE.UU Este (Ohio).
+					
+4. En el panel de navegación, en **NETWORK & SECURITY**, seleccione **Key Pairs**.
+
+**sugerencia**
+
+El panel de navegación se encuentra en el lado izquierdo de la consola. Si no ve el panel, puede que este se haya minimizado; elija la flecha para ampliar el panel. Puede que tenga que desplazarse hacia abajo para ver el enlace **Key Pairs (Pares de claves)**.
+
+5. Seleccione **Create Key Pair**.
+
+6. Escriba un nombre para el nuevo par de claves en el campo **Key pair name (Nombre del par de claves)** del cuadro de diálogo **Create Key Pair (Crear par de claves)** y, a continuación, seleccione **Create (Crear)**. Utilice un nombre fácil de recordar, como su nombre de usuario de IAM, seguido de -key-pair y del nombre de la región. Por ejemplo, _me-key-pairuseast2_.
+
+Su navegador descargará el archivo de clave privada automáticamente. El nombre de archivo base es el nombre que especificó como nombre del par de claves, y la extensión del archivo es .pem. Guarde el archivo de clave privada en un lugar seguro.
+
+importante
+
+Esta es la única oportunidad para guardar el archivo de clave privada. Deberá proporcionar el nombre de su par de claves al lanzar una instancia, y la clave privada correspondiente cada vez que se conecte a dicha instancia.
+
+Si va a usar un cliente SSH en un equipo Mac o Linux para conectarse a su instancia de Linux, utilice el comando a continuación para establecer los permisos de su archivo de clave privada de manera que solo usted pueda leerlo.
+
+chmod 400 your_user_name-key-pair-region_name.pem
+Si no configura estos permisos, no podrá conectarse a la instancia con este par de claves. Para obtener más información, consulte Error: Unprotected Private Key File.
+
+Para obtener más información, consulte Pares de claves de Amazon EC2.
+
+Para conectarse a la instancia mediante el par de claves
+
+Para conectarse a la instancia de Linux desde un equipo que ejecute Mac o Linux, especificará el archivo .pem a su cliente SSH con la opción -i y la ruta a su clave privada. Para conectarse a la instancia de Linux desde un equipo que ejecute Windows, puede utilizar MindTerm o PuTTY. Si pretende utilizar PuTTY, deberá instalarlo y utilizar el siguiente procedimiento para convertir el archivo .pem a un archivo .ppk.
+
+Para prepararse para conectarse a una instancia de Linux desde Windows mediante PuTTY (paso opcional)
+
+Descargue PuTTY desde http://www.chiark.greenend.org.uk/~sgtatham/putty/ e instálelo. Asegúrese de instalar el conjunto completo.
+
+Inicie PuTTYgen (por ejemplo, desde el menú Inicio, elija Todos los programas > PuTTY > PuTTYgen).
+
+En Type of key to generate (Tipo de clave a generar), elija RSA.
+
+
+						Clave SSH-2 RSA en PuTTYgen
+					
+Elija Load (Cargar). De forma predeterminada, PuTTYgen muestra solo archivos con la extensión .ppk. Para localizar el archivo .pem, seleccione la opción de mostrar todos los tipos de archivo.
+
+
+						Selección de todos los tipos de archivos
+					
+Seleccione el archivo de clave privada que creó en el procedimiento anterior y elija Open (Abrir). Elija OK (Aceptar) para descartar el cuadro de diálogo de confirmación.
+
+Elija Save private key (Guardar clave privada). PuTTYgen mostrará una advertencia sobre guardar la clave sin contraseña. Elija Yes (Sí).
+
+Especifique mismo el nombre de clave que utilizó para el par de claves. PuTTY añade automáticamente la extensión de archivo .ppk.
+
 # Conexión con la instancia de Linux
 
 Conéctese a las instancias de Linux que lanzó y transfiera archivos entre el equipo local y la instancia.
