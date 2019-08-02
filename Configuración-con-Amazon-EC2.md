@@ -130,7 +130,71 @@ Para obtener más información, consulte [Pares de claves de Amazon EC2](https:/
 
 **Para conectarse a la instancia mediante el par de claves**
 
-Para conectarse a la instancia de Linux desde un equipo que ejecute Mac o Linux, especificará el archivo .pem a su cliente SSH con la opción -i y la ruta a su clave privada. 
+Para conectarse a la instancia de Linux desde un equipo que ejecute Mac o Linux, especificará el archivo .pem a su cliente SSH con la opción -i y la ruta a su clave privada.
+
+# Crear una nube virtual privada (VPC)
+
+Amazon VPC le permite lanzar recursos de AWS en la red virtual que ha definido, lo que se conoce como una nube virtual privada (VPC). Los tipos de instancias EC2 más recientes requiere que lance las instancias en una VPC. Si dispone de una VPC predeterminada, puede omitir esta sección y pasar a la siguiente tarea [Creación de un grupo de seguridad](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html#create-a-base-security-group). Para determinar si tiene una VPC predeterminada, abra la consola de Amazon EC2 y busque **Default VPC (VPC predeterminada)** en **Account Attributes (Atributos de cuenta)** en el panel. Si no tiene una VPC predeterminada en el panel, puede crear una VPC no predeterminada siguiendo los pasos que se indican a continuación.
+
+**Para crear una VPC no predeterminada**
+
+1. Abra la consola de Amazon VPC en https://console.aws.amazon.com/vpc/.
+
+2. En la barra de navegación, seleccione una región para la VPC. Cada VPC corresponde a una región específica, así que deberá seleccionar la región en la que creó el par de claves.
+
+3. En el panel de VPC, elija **Launch VPC Wizard (Lanzar el asistente de VPC)**.
+
+4. En la página **Step 1: Select a VPC Configuration (Paso 1: Seleccionar una configuración de la VPC)**, asegúrese de que esté seleccionada la opción **VPC with a Single Public Subnet (VPC con una única subred pública)** y elija **Select (Seleccionar)**.
+
+5. En la página **Step 2: VPC with a Single Public Subnet (Paso 2: VPC con una única subred pública)**, escriba un nombre fácil de recordar para la VPC en el campo **VPC name (Nombre de la VPC)**. Deje los valores predeterminados en las demás opciones de configuración y elija **Create VPC (Crear VPC)**. En la página de confirmación, elija **OK (Aceptar)**.
+
+Para obtener más información sobre las VPC, consulte la [Guía del usuario de Amazon VPC](https://docs.aws.amazon.com/es_es/vpc/latest/userguide/what-is-amazon-vpc.html).
+
+# Creación de un grupo de seguridad
+
+Los grupos de seguridad actúan como firewall para las instancias asociadas al controlar el tráfico entrante y saliente en el ámbito de la instancia. Debe agregar reglas a un grupo de seguridad que le permita conectarse a la instancia desde su dirección IP mediante SSH. También se pueden añadir reglas que permitan HTTP de entrada y salida y acceso HTTPS desde cualquier lugar.
+
+Recuerde que si pretende lanzar instancias en varias regiones, deberá crear un grupo de seguridad por región. Para obtener más información sobre las regiones, consulte Regiones y zonas de disponibilidad.
+
+Requisitos previos
+
+Necesitará la dirección IPv4 pública de su equipo local. El editor de grupos de seguridad en la consola de Amazon EC2 puede detectar la dirección IPv4 pública automáticamente. También puede buscar la frase "cuál es mi dirección IP" en un navegador de Internet o utilizar el siguiente servicio: Check IP. Si se conecta a través de un proveedor de Internet (ISP) o protegido por un firewall sin una dirección IP estática, deberá identificar el rango de direcciones IP utilizadas por los equipos cliente.
+
+Para crear un grupo de seguridad con los privilegios mínimos
+
+Abra la consola de Amazon EC2 en https://console.aws.amazon.com/ec2/.
+
+sugerencia
+
+También puede utilizar la consola de Amazon VPC para crear un grupo de seguridad. Sin embargo, las instrucciones de este procedimiento no coinciden con la consola de Amazon VPC. Por consiguiente, si ha cambiado a la consola de Amazon VPC en la sección anterior, vuelva a cambiar a la consola de Amazon EC2 y siga estas instrucciones, o bien siga las instrucciones de Configuración de un grupo de seguridad para la VPC en la Guía de introducción a Amazon VPC.
+
+En la barra de navegación, seleccione una región para el grupo de seguridad. Cada grupo de seguridad corresponde a una región específica, así que deberá seleccionar la región en la que creó el par de claves.
+
+
+						Selección de una región
+					
+Elija Security Groups en el panel de navegación.
+
+Elija Create Security Group.
+
+Escriba un nombre y una descripción para el nuevo grupo de seguridad. Utilice un nombre fácil de recordar, como su nombre de usuario de IAM, seguido de _SG_ y del nombre de la región. Por ejemplo, yo_SG_uswest2.
+
+En la lista VPC, seleccione la VPC. Si dispone de una VPC predeterminada, es la que se marca con un asterisco (*).
+
+En la pestaña Inbound (Entrada), cree las siguientes reglas (elija Add Rule (Añadir regla) para cada nueva regla) y, a continuación, elija Create (Crear):
+
+Seleccione HTTP en la lista Type y asegúrese de que Source está ajustado en Anywhere (0.0.0.0/0).
+
+Seleccione HTTPS en la lista Type y asegúrese de que Source está ajustado en Anywhere (0.0.0.0/0).
+
+Elija SSH en la lista Type (Tipo). En el cuadro Source (Origen), elija My IP (Mi IP) para rellenar automáticamente el campo con la dirección IPv4 pública de su equipo local. O bien, elija Custom (Personalizada) y especifique la dirección IPv4 pública de su equipo o su red en notación CIDR. Para especificar una dirección IP individual en notación CIDR, añada el sufijo de enrutamiento /32, por ejemplo, 203.0.113.25/32. Si su empresa asigna direcciones de un rango, especifíquelo; por ejemplo, 203.0.113.0/24.
+
+aviso
+
+Por motivos de seguridad, recomendamos que no permita el acceso SSH desde todas las direcciones IPv4 (0.0.0.0/0) a la instancia, excepto con fines de prueba y solamente durante un breve periodo de tiempo.
+
+Para obtener más información, consulte Grupos de seguridad de Amazon EC2 para las instancias de Linux.
+ 
 # Conexión con la instancia de Linux
 
 Conéctese a las instancias de Linux que lanzó y transfiera archivos entre el equipo local y la instancia.
