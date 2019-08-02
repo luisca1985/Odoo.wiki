@@ -2,6 +2,7 @@
   * [Inscripción en AWS](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#inscripci%C3%B3n-en-aws)
   * [Creación de un usuario de IAM](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#creaci%C3%B3n-de-un-usuario-de-iam)
   * [Creación de un par de claves](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#creaci%C3%B3n-de-un-par-de-claves)
+  * [xxx](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#crear-una-nube-virtual-privada-vpc)
   * [Conexión con la instancia de Linux](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#conexi%C3%B3n-con-la-instancia-de-linux)
     * [Cliente SSH](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#cliente-ssh)
       * [Requisitos previos](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#requisitos-previos)
