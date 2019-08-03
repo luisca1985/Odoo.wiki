@@ -281,6 +281,8 @@ Para conectarse a la instancia de Linux mediante un cliente SSH, use el siguient
 
 1. En una ventana de terminal, utilice el comando ssh para conectarse a la instancia. Especifique el archivo de clave privada (.pem), el nombre de usuario de la AMI y el nombre de DNS público de la instancia. Por ejemplo, si ha utilizado Ubuntu el nombre de usuario es `ubuntu`, o si es Amazon Linux 2 o la AMI de Amazon Linux, el nombre de usuario es `ec2-user`. Para obtener más información acerca de cómo buscar el nombre de usuario de una AMI y el nombre de DNS de una instancia, consulte [Obtenga información sobre su instancia](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/connection-prereqs.html#connection-prereqs-get-info-about-instance).
 
+`ssh -i /path/chicharrones-key-pairs-sa-east-1.pem ubuntu@ec2-54-233-65-80.sa-east-1.compute.amazonaws.com`
+
 `ssh -i /path/my-key-pair.pem ec2-user@ec2-198-51-100-1.compute-1.amazonaws.com`
 
 Debería ver una respuesta como lo siguiente:
@@ -293,7 +295,9 @@ Debería ver una respuesta como lo siguiente:
 
 `Are you sure you want to continue connecting (yes/no)?`
 
-2. (Solo IPv6) También puede conectarse a la instancia mediante su dirección IPv6. Especifique el comando ssh con la ruta al archivo de clave privada (.pem), el nombre de usuario adecuado y la dirección IPv6. Por ejemplo, si ha utilizado Amazon Linux 2 o la AMI de Amazon Linux, el nombre de usuario es ec2-user.
+2. (Solo IPv6) También puede conectarse a la instancia mediante su dirección IPv6. Especifique el comando ssh con la ruta al archivo de clave privada (.pem), el nombre de usuario adecuado y la dirección IPv6. Por ejemplo, si ha utilizado Ubuntu el nombre de usuario es `ubuntu`, si se utilizado Amazon Linux 2 o la AMI de Amazon Linux, el nombre de usuario es `ec2-user`.
+
+`ssh -i /path/chicharrones-key-pairs-sa-east-1.pem ubuntu@2001:db8:1234:1a00:9691:9503:25ad:1761`
 
 `ssh -i /path/my-key-pair.pem ec2-user@2001:db8:1234:1a00:9691:9503:25ad:1761`
 
@@ -301,7 +305,7 @@ Debería ver una respuesta como lo siguiente:
 
 4. Escriba yes. Debería ver una respuesta como lo siguiente:
 
-`Warning: Permanently added 'ec2-198-51-100-1.compute-1.amazonaws.com' (RSA)`
+`Warning: Permanently added 'ec2-54-233-65-80.sa-east-1.compute.amazonaws.com' (RSA)`
 
 `to the list of known hosts.`
 
