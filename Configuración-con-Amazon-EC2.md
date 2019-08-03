@@ -54,7 +54,7 @@ Le recomendamos que siga la práctica recomendada de utilizar el usuario de IAM 
 
 7. En **Set permissions (Establecer persmisos)**, elija **Add user to group (Añadir usuario a grupo)**.
 
-8. Elija **Create group (Crear grupo)*.
+8. Elija **Create group (Crear grupo)**.
 
 9. En el cuadro de diálogo **Create group (Crear grupo)**, en **Group name (Nombre del grupo)** escriba **Administrators**.
 
