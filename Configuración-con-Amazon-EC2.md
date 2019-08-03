@@ -203,7 +203,7 @@ Para obtener más información, consulte [Grupos de seguridad de Amazon EC2 para
 
 [Ver video](https://youtu.be/jjhJc1rmbSI)
 
-# [Lanzamiento de una instancia](https://youtu.be/py4YCJy0HUw)
+# [Lanzamiento de una instancia](https://youtu.be/uakD2P3wc0U)
 
 Puede lanzar una instancia de Linux mediante la Consola de administración de AWS, tal como se describe en el procedimiento siguiente. Este tutorial tiene por objetivo ayudarle a lanzar su primera instancia rápidamente, por lo que no cubre todas las opciones posibles. Para obtener más información sobre las opciones avanzadas, consulte [Lanzamiento de una instancia](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/launching-instance.html).
 
@@ -245,7 +245,8 @@ Cuando esté listo, seleccione la casilla de confirmación y después elija **La
 
 11. Puede que transcurran unos minutos hasta que la instancia esté lista para conectarse a ella. Compruebe que la instancia haya superado las comprobaciones de estado; puede ver esta información en la columna **Status Checks**.
 
-[Ver video](https://youtu.be/py4YCJy0HUw)
+[Ver video - Ubuntu](https://youtu.be/uakD2P3wc0U)
+[Ver video - Amazon Linux 2](https://youtu.be/py4YCJy0HUw)
 
 # Conexión con la instancia de Linux
 
