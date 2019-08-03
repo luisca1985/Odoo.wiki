@@ -12,4 +12,4 @@
 * [Instalación Odoo](https://github.com/luisca1985/Odoo/wiki/Instalaci%C3%B3n-Odoo)
   * [PostgreSQL](https://github.com/luisca1985/Odoo/wiki/Instalaci%C3%B3n-Odoo#postgresql)
     * [Instalación de PostgreSQL](https://github.com/luisca1985/Odoo/wiki/Instalaci%C3%B3n-Odoo#instalaci%C3%B3n-de-postgresql)
-    * [xxx]()
+    * [xxx](https://github.com/luisca1985/Odoo/wiki/Instalaci%C3%B3n-Odoo#utilizando-roles-y-bases-de-datos-de-postgres)
