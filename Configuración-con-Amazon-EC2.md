@@ -137,6 +137,7 @@ Para obtener más información, consulte [Pares de claves de Amazon EC2](https:/
 Para conectarse a la instancia de Linux desde un equipo que ejecute Mac o Linux, especificará el archivo .pem a su cliente SSH con la opción -i y la ruta a su clave privada.
 
 [Ver video](https://youtu.be/j-g866HB8OQ)
+[Ver video 2. Para  Linux](https://youtu.be/Zp2z8NBN0zA)
 
 # [Crear una nube virtual privada (VPC)](https://youtu.be/Myz7-Mi4sq0)
 
