@@ -11,4 +11,5 @@
       * [Conexión a la instancia de Linux mediante un cliente SSH](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#conexi%C3%B3n-a-la-instancia-de-linux-mediante-un-cliente-ssh)
 * [Instalación Odoo](https://github.com/luisca1985/Odoo/wiki/Instalaci%C3%B3n-Odoo)
   * [PostgreSQL](https://github.com/luisca1985/Odoo/wiki/Instalaci%C3%B3n-Odoo#postgresql)
-    * [Utilizando Roles y Bases de Datos de Postgres](https://github.com/luisca1985/Odoo/wiki/Instalaci%C3%B3n-Odoo#instalaci%C3%B3n-de-postgresql)
+    * [Instalación de PostgreSQL](https://github.com/luisca1985/Odoo/wiki/Instalaci%C3%B3n-Odoo#instalaci%C3%B3n-de-postgresql)
+    * [xxx]()
