@@ -198,7 +198,49 @@ Por motivos de seguridad, recomendamos que no permita el acceso SSH desde todas 
 
 Para obtener más información, consulte [Grupos de seguridad de Amazon EC2 para las instancias de Linux](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/using-network-security.html).
 
-[Ver video](https://youtu.be/jjhJc1rmbSI) 
+[Ver video](https://youtu.be/jjhJc1rmbSI)
+
+# Lanzamiento de una instancia
+
+Puede lanzar una instancia de Linux mediante la Consola de administración de AWS, tal como se describe en el procedimiento siguiente. Este tutorial tiene por objetivo ayudarle a lanzar su primera instancia rápidamente, por lo que no cubre todas las opciones posibles. Para obtener más información sobre las opciones avanzadas, consulte [Lanzamiento de una instancia](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/launching-instance.html).
+
+**Para lanzar una instancia**
+
+1. Abra la consola de Amazon EC2 en https://console.aws.amazon.com/ec2/.
+
+2. En el panel de la consola, elija **Launch Instance**.
+
+3. En la página **Elegir una imagen de máquina de Amazon (AMI)**, se muestra una lista de configuraciones básicas denominadas _imágenes de máquina de Amazon (AMI)_, que sirven como plantillas para la instancia. Seleccione una versión HVM de Amazon Linux 2. Observe que estas AMI están marcadas como "Free tier eligible" (Apta para la capa gratuita).
+
+4. En la página **Choose an Instance Type (Elegir un tipo de instancia)**, puede seleccionar la configuración de hardware de la instancia. Seleccione el tipo t2.micro, que es la opción predeterminada. Observe que este tipo de instancia es apta para la capa gratuita.
+
+5. Elija **Review and Launch (Revisar y lanzar)** para dejar que el asistente rellene los demás valores de configuración automáticamente.
+
+6. En la página **Review Instance Launch (Revisar lanzamiento de instancia)**, en **Security Groups (Grupos de seguridad)**, verá que el asistente ha creado y seleccionado un grupo de seguridad. Puede usar este grupo de seguridad o, como opción, puede seleccionar el grupo de seguridad que creó durante la configuración inicial con los siguientes pasos:
+
+   a. Elija **Edit security groups**.
+
+   b. En la página **Configure Security Group**, asegúrese de que **Select an existing security group** está seleccionado.
+
+   c. Seleccione el grupo de seguridad en la lista de grupos de seguridad existentes y, a continuación, elija **Review and Launch (Revisar y lanzar)**.
+
+7. En la página **Review Instance Launch**, elija **Launch**.
+
+8. Cuando se le solicite un par de claves, seleccione **Choose an existing key pair (Elegir un par de claves existente)** y, a continuación, seleccione el par de claves que creó durante la configuración inicial.
+
+Como opción, puede crear un nuevo par de claves. Seleccione **Create a new key pair (Crear un nuevo par de claves)**, escriba un nombre para el par de claves y elija **Download Key Pair (Descargar par de claves)**. Esta es la única oportunidad para guardar el archivo de clave privada, así que asegúrese de descargarlo. Guarde el archivo de clave privada en un lugar seguro. Deberá proporcionar el nombre de su par de claves al lanzar una instancia, y la clave privada correspondiente cada vez que se conecte a dicha instancia.
+
+**aviso**
+
+No seleccione la opción **Proceed without a key pair**. Si lanza la instancia sin un par de claves, no podrá conectarse a ella.
+
+Cuando esté listo, seleccione la casilla de confirmación y después elija **Launch Instances**.
+
+9. Verá una página de confirmación que indicará que la instancia se está lanzando. Elija **View Instances** para cerrar la página de confirmación y volver a la consola.
+
+10. Puede ver el estado del lanzamiento en la pantalla **Instances (Instancias)**. La instancia tarda poco tiempo en lanzarse. Al lanzar una instancia, su estado inicial es pending. Una vez iniciada la instancia, el estado cambia a running y recibe un nombre de DNS público. (Si la columna **Public DNS (IPv4) (DNS público (IPv4))** está oculta, elija **Show/Hide Columns (Mostrar/ocultar columnas)** (el icono con forma de engranaje) en la esquina superior derecha de la página y, a continuación, seleccione **Public DNS (IPv4) (DNS público (IPv4))**).
+
+11. Puede que transcurran unos minutos hasta que la instancia esté lista para conectarse a ella. Compruebe que la instancia haya superado las comprobaciones de estado; puede ver esta información en la columna **Status Checks**.
 
 # Conexión con la instancia de Linux
 
