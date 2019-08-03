@@ -54,7 +54,7 @@ For instance, in the last example, you were instructed to get to the Postgres pr
 
 Por ejemplo, en el último ejemplo, se le indicó que llegara al prompt de Postgres cambiando primero al usuario **postgres** y luego ejecutando `psql` para abrir el indicador de Postgres. Puede hacer esto en un solo paso ejecutando el comando único `psql` como usuario de **postgres** con `sudo`, de esta manera:
 
-        $ sudo -u postgres psql
+    $ sudo -u postgres psql
 
 This will log you directly into Postgres without the intermediary bash shell in between.
 
