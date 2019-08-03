@@ -156,7 +156,7 @@ Para obtener más información sobre las VPC, consulte la [Guía del usuario de 
 
 [Ver video](https://youtu.be/Myz7-Mi4sq0)
 
-# Creación de un grupo de seguridad
+# [Creación de un grupo de seguridad](https://youtu.be/jjhJc1rmbSI)
 
 Los grupos de seguridad actúan como firewall para las instancias asociadas al controlar el tráfico entrante y saliente en el ámbito de la instancia. Debe agregar reglas a un grupo de seguridad que le permita conectarse a la instancia desde su dirección IP mediante SSH. También se pueden añadir reglas que permitan HTTP de entrada y salida y acceso HTTPS desde cualquier lugar.
 
@@ -197,7 +197,9 @@ También puede utilizar la consola de Amazon VPC para crear un grupo de segurida
 Por motivos de seguridad, recomendamos que no permita el acceso SSH desde todas las direcciones IPv4 (0.0.0.0/0) a la instancia, excepto con fines de prueba y solamente durante un breve periodo de tiempo.
 
 Para obtener más información, consulte [Grupos de seguridad de Amazon EC2 para las instancias de Linux](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/using-network-security.html).
- 
+
+[Ver video](https://youtu.be/jjhJc1rmbSI) 
+
 # Conexión con la instancia de Linux
 
 Conéctese a las instancias de Linux que lanzó y transfiera archivos entre el equipo local y la instancia.
