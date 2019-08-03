@@ -246,6 +246,7 @@ Cuando esté listo, seleccione la casilla de confirmación y después elija **La
 11. Puede que transcurran unos minutos hasta que la instancia esté lista para conectarse a ella. Compruebe que la instancia haya superado las comprobaciones de estado; puede ver esta información en la columna **Status Checks**.
 
 [Ver video - Ubuntu](https://youtu.be/uakD2P3wc0U)
+
 [Ver video - Amazon Linux 2](https://youtu.be/py4YCJy0HUw)
 
 # Conexión con la instancia de Linux
