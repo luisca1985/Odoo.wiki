@@ -8,7 +8,7 @@ Si todavía no se ha inscrito en AWS, o si necesita asistencia para lanzar la pr
 4. [Crear una nube virtual privada (VPC)](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#crear-una-nube-virtual-privada-vpc)
 5. [Creación de un grupo de seguridad](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#creaci%C3%B3n-de-un-grupo-de-seguridad)
 
-# Inscripción en AWS
+# [Inscripción en AWS](http://youtu.be/iUyZxiTv8hM)
 
 Al inscribirse en *Amazon Web Services (AWS)*, su cuenta de AWS se inscribe automáticamente en todos los servicios de AWS, incluido Amazon EC2. Solo se le cobrará por los servicios que utilice.
 
@@ -89,6 +89,8 @@ Si no desea que la dirección URL de la página de inicio de sesión contenga el
 Para verificar el enlace de inicio de sesión de los usuarios de IAM de su cuenta, abra la consola de y compruebe **el enlace de inicio de sesión de los usuarios de IAM** en el panel.
 
 Para obtener más información acerca de IAM, consulte [IAM y Amazon EC2](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/UsingIAM.html#intro-to-iam).
+
+[Ver video](https://youtu.be/UN4w_EvlzNY)
 
 # Creación de un par de claves
 
