@@ -4,7 +4,7 @@
   * [Creación de un par de claves](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#creaci%C3%B3n-de-un-par-de-claves)
   * [Crear una nube virtual privada (VPC)](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#crear-una-nube-virtual-privada-vpc)
   * [Creación de un grupo de seguridad](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#creaci%C3%B3n-de-un-grupo-de-seguridad)
-  * [xxx](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#lanzamiento-de-una-instancia)
+  * [Lanzamiento de una instancia](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#lanzamiento-de-una-instancia)
   * [Conexión con la instancia de Linux](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#conexi%C3%B3n-con-la-instancia-de-linux)
     * [Cliente SSH](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#cliente-ssh)
       * [Requisitos previos](https://github.com/luisca1985/Odoo/wiki/Configuraci%C3%B3n-con-Amazon-EC2#requisitos-previos)
