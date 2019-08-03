@@ -213,7 +213,7 @@ Puede lanzar una instancia de Linux mediante la Consola de administración de AW
 
 2. En el panel de la consola, elija **Launch Instance**.
 
-3. En la página **Elegir una imagen de máquina de Amazon (AMI)**, se muestra una lista de configuraciones básicas denominadas _imágenes de máquina de Amazon (AMI)_, que sirven como plantillas para la instancia. Seleccione una versión HVM de Amazon Linux 2. Observe que estas AMI están marcadas como "Free tier eligible" (Apta para la capa gratuita).
+3. En la página **Elegir una imagen de máquina de Amazon (AMI)**, se muestra una lista de configuraciones básicas denominadas _imágenes de máquina de Amazon (AMI)_, que sirven como plantillas para la instancia. Seleccione una versión HVM de Ubuntu (Amazon Linux 2). Observe que estas AMI están marcadas como "Free tier eligible" (Apta para la capa gratuita).
 
 4. En la página **Choose an Instance Type (Elegir un tipo de instancia)**, puede seleccionar la configuración de hardware de la instancia. Seleccione el tipo t2.micro, que es la opción predeterminada. Observe que este tipo de instancia es apta para la capa gratuita.
 
