@@ -28,7 +28,7 @@ Anote su número de cuenta de AWS porque lo necesitará en la siguiente tarea.
 
 [Ver video](http://youtu.be/iUyZxiTv8hM)
 
-# Creación de un usuario de IAM
+# [Creación de un usuario de IAM](https://youtu.be/UN4w_EvlzNY)
 
 Cuando obtenga acceso a los servicios de AWS, como Amazon EC2, debe proporcionar las credenciales para que estos puedan determinar si tiene permiso de acceso a sus recursos. La consola requiere que especifique la contraseña. Puede crear claves de acceso para su cuenta de AWS para tener acceso a la interfaz de línea de comandos o API. No obstante, no recomendamos que tenga acceso a AWS con las credenciales de su cuenta de AWS; es mejor que utilice AWS *Identity and Access Management (IAM)* en su lugar. Cree un usuario de IAM y añádalo a un grupo de IAM con permisos administrativos, o conceda al usuario permisos administrativos. A continuación, puede tener acceso a AWS mediante una dirección URL especial y las credenciales del usuario de IAM.
 
