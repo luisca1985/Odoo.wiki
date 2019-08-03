@@ -13,38 +13,53 @@ Dado que es la primera vez que se utiliza apt en esta sesión,se debe refrescar 
 
 ## Utilizando Roles y Bases de Datos de Postgres
 
-By default, Postgres uses a concept called "roles" to handle in authentication and authorization. These are, in some ways, similar to regular Unix-style accounts, but Postgres does not distinguish between users and groups and instead prefers the more flexible term "role".
+Por defecto, Postgres utiliza un concepto llamado **roles (roles)** para manejar la autenticación y autorización. Éstas son, de alguna manera, similar al estilo regular de las cuentas de Unix, sin embargo, Postgres no distingue entre usuarios y grupos y envés de esto se prefiere el término flexible de **role (rol)**.
 
-Upon installation, Postgres is set up to use ident authentication, meaning that it associates Postgres roles with a matching Unix/Linux system account. If a role exists within Postgres, a Unix/Linux username with the same name is able to sign in as that role.
+Dentro de la instalación, Postgres está configurado como identidad de autenticación, lo cual significa que se asocian los roles de Postgres con una cuenta de sistemas Unix/Linux. Si un rol existe dentro de Postgres, un nombre de usuario Unix/Linux con el mismo nombre se habilita para para iniciar sesión con ese rol.
 
-The installation procedure created a user account called postgres that is associated with the default Postgres role. In order to use Postgres, you can log into that account.
+El proceso de instalación crea una cuenta de usuario llamada postgres que está asociada con el rol por defecto de Postgres. Con el fin de utilizar Postgres, puede iniciar sesión utilizando dicha cuenta.
 
-There are a few ways to utilize this account to access Postgres.
+Hay algunas formas para utilizar esta cuenta para acceder a Postgres.
 
-Switching Over to the postgres Account
-Switch over to the postgres account on your server by typing:
 
-sudo -i -u postgres
+### Cambiar a la cuenta de postgres
+
+Cambie a la cuenta de **postgres** dentro de su servidor 
+
+Cambie a la cuenta de postgres dentro de servidor escribiendo:
+
+       $ sudo -i -u postgres
+
 You can now access a Postgres prompt immediately by typing:
 
-psql
-This will log you into the PostgreSQL prompt, and from here you are free to interact with the database management system right away.
+Ahora puede acceder a un Postgres prompt de manera inmediata escribiendo:
 
-Exit out of the PostgreSQL prompt by typing:
+       $ psql
 
-\q
-This will bring you back to the postgres Linux command prompt.
 
-Accessing a Postgres Prompt Without Switching Accounts
-You can also run the command you'd like with the postgres account directly with sudo.
+Esto lo conectará al PostgreSQL prompt, y desde aquí puede interactuar con el sistema de administración de la base de datos de inmediato.
+
+Puede salir del PostgreSQL prompt escribiendo:
+
+       postgres=# \q
+
+Esto lo llevara de vuelta al `postgres` command prompt de Linux.
+
+### Acceder a un Postgres prompt sin cambiar de cuenta
+
+También puede ejecutar el comando que desee con la cuenta de **postgres** directamente con `sudo`.
 
 For instance, in the last example, you were instructed to get to the Postgres prompt by first switching to the postgres user and then running psql to open the Postgres prompt. You could do this in one step by running the single command psql as the postgres user with sudo, like this:
 
-sudo -u postgres psql
+
+Por ejemplo, en el último ejemplo, se le indicó que llegara al prompt de Postgres cambiando primero al usuario **postgres** y luego ejecutando `psql` para abrir el indicador de Postgres. Puede hacer esto en un solo paso ejecutando el comando único `psql` como usuario de **postgres** con `sudo`, de esta manera:
+
+        $ sudo -u postgres psql
+
 This will log you directly into Postgres without the intermediary bash shell in between.
 
-Again, you can exit the interactive Postgres session by typing:
+Esto lo registrará directamente en Postgres sin el shell `bash` intermedio.
 
-\q
-Many use cases require more than one Postgres role. Read on to learn how to configure these.
+Nuevamente, puede salir de la sesión interactiva de Postgres escribiendo:
 
+       postgres=# \q
