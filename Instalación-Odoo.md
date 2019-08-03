@@ -62,4 +62,4 @@ Esto lo registrará directamente en Postgres sin el shell `bash` intermedio.
 
 Nuevamente, puede salir de la sesión interactiva de Postgres escribiendo:
 
-   postgres=# \q
+    postgres=# \q
