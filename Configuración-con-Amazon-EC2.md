@@ -10,7 +10,7 @@ Si todavía no se ha inscrito en AWS, o si necesita asistencia para lanzar la pr
 
 # Inscripción en AWS
 
-Al inscribirse en Amazon Web Services (AWS), su cuenta de AWS se inscribe automáticamente en todos los servicios de AWS, incluido Amazon EC2. Solo se le cobrará por los servicios que utilice.
+Al inscribirse en *Amazon Web Services (AWS)*, su cuenta de AWS se inscribe automáticamente en todos los servicios de AWS, incluido Amazon EC2. Solo se le cobrará por los servicios que utilice.
 
 Con Amazon EC2 paga únicamente por lo que usa. Si es cliente nuevo de AWS, puede comenzar con Amazon EC2 de forma gratuita. Para obtener más información, consulte [Capa gratuita de AWS](https://aws.amazon.com/es/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc).
 
@@ -30,7 +30,7 @@ Anote su número de cuenta de AWS porque lo necesitará en la siguiente tarea.
 
 # Creación de un usuario de IAM
 
-Cuando obtenga acceso a los servicios de AWS, como Amazon EC2, debe proporcionar las credenciales para que estos puedan determinar si tiene permiso de acceso a sus recursos. La consola requiere que especifique la contraseña. Puede crear claves de acceso para su cuenta de AWS para tener acceso a la interfaz de línea de comandos o API. No obstante, no recomendamos que tenga acceso a AWS con las credenciales de su cuenta de AWS; es mejor que utilice AWS Identity and Access Management (IAM) en su lugar. Cree un usuario de IAM y añádalo a un grupo de IAM con permisos administrativos, o conceda al usuario permisos administrativos. A continuación, puede tener acceso a AWS mediante una dirección URL especial y las credenciales del usuario de IAM.
+Cuando obtenga acceso a los servicios de AWS, como Amazon EC2, debe proporcionar las credenciales para que estos puedan determinar si tiene permiso de acceso a sus recursos. La consola requiere que especifique la contraseña. Puede crear claves de acceso para su cuenta de AWS para tener acceso a la interfaz de línea de comandos o API. No obstante, no recomendamos que tenga acceso a AWS con las credenciales de su cuenta de AWS; es mejor que utilice AWS *Identity and Access Management (IAM)* en su lugar. Cree un usuario de IAM y añádalo a un grupo de IAM con permisos administrativos, o conceda al usuario permisos administrativos. A continuación, puede tener acceso a AWS mediante una dirección URL especial y las credenciales del usuario de IAM.
 
 Si se ha inscrito en AWS, pero no ha creado un usuario de IAM para usted, puede crearlo en la consola de IAM. Si no está familiarizado con el uso de la consola, consulte [Trabajar con la Consola de administración de AWS](https://docs.aws.amazon.com/es_es/awsconsolehelpdocs/latest/gsg/getting-started.html) para obtener una visión general.
 
