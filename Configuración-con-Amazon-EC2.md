@@ -275,3 +275,27 @@ Para conectarse a la instancia de Linux mediante un cliente SSH, use el siguient
 **Para conectarse a la instancia mediante SSH**
 
 1. En una ventana de terminal, utilice el comando ssh para conectarse a la instancia. Especifique el archivo de clave privada (.pem), el nombre de usuario de la AMI y el nombre de DNS público de la instancia. Por ejemplo, si ha utilizado Amazon Linux 2 o la AMI de Amazon Linux, el nombre de usuario es ec2-user. Para obtener más información acerca de cómo buscar el nombre de usuario de una AMI y el nombre de DNS de una instancia, consulte [Obtenga información sobre su instancia](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/connection-prereqs.html#connection-prereqs-get-info-about-instance).
+
+`ssh -i /path/my-key-pair.pem ec2-user@ec2-198-51-100-1.compute-1.amazonaws.com`
+
+Debería ver una respuesta como lo siguiente:
+
+`The authenticity of host 'ec2-198-51-100-1.compute-1.amazonaws.com (10.254.142.33)'` 
+
+`can't be established.`
+
+`RSA key fingerprint is 1f:51:ae:28:bf:89:e9:d8:1f:25:5d:37:2d:7d:b8:ca:9f:f5:f1:6f.`
+
+`Are you sure you want to continue connecting (yes/no)?`
+
+2. (Solo IPv6) También puede conectarse a la instancia mediante su dirección IPv6. Especifique el comando ssh con la ruta al archivo de clave privada (.pem), el nombre de usuario adecuado y la dirección IPv6. Por ejemplo, si ha utilizado Amazon Linux 2 o la AMI de Amazon Linux, el nombre de usuario es ec2-user.
+
+`ssh -i /path/my-key-pair.pem ec2-user@2001:db8:1234:1a00:9691:9503:25ad:1761`
+
+3. (Opcional) Verifique que la huella digital en la alerta de seguridad coincide con la huella digital que obtuvo anteriormente en (Opcional) Obtenga la huella digital de la instancia. Si estas huellas digitales no coinciden, alguien podría intentar un ataque man-in-the-middle (MITM). Si coinciden, continúe con el siguiente paso.
+
+4. Escriba yes. Debería ver una respuesta como lo siguiente:
+
+`Warning: Permanently added 'ec2-198-51-100-1.compute-1.amazonaws.com' (RSA)`
+
+`to the list of known hosts.`
