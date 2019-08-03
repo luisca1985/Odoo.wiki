@@ -273,7 +273,7 @@ Antes de conectarse a la instancia de Linux, se deben completar los siguientes r
 
 [Ver video](https://youtu.be/CWvCygThtOM)
 
-### [Conexión a la instancia de Linux mediante un cliente SSH](https://youtu.be/UuPJnvcdPi8)
+### [Conexión a la instancia de Linux mediante un cliente SSH](https://youtu.be/3PzaD1x5P0E)
 
 Para conectarse a la instancia de Linux mediante un cliente SSH, use el siguiente procedimiento. Si aparece un error al intentar conectarse a la instancia, consulte [Solución de problemas con la conexión a la instancia](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html).
 
@@ -301,4 +301,6 @@ Debería ver una respuesta como lo siguiente:
        Warning: Permanently added 'ec2-54-233-65-80.sa-east-1.compute.amazonaws.com' (RSA)
        to the list of known hosts.
 
-[Ver video](https://youtu.be/UuPJnvcdPi8)
+[Ver video - Ubuntu](https://youtu.be/3PzaD1x5P0E)
+
+[Ver video - Amazon Linux 2](https://youtu.be/UuPJnvcdPi8)
