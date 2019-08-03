@@ -136,7 +136,7 @@ Para conectarse a la instancia de Linux desde un equipo que ejecute Mac o Linux,
 
 [Ver video](https://youtu.be/j-g866HB8OQ)
 
-# Crear una nube virtual privada (VPC)
+# [Crear una nube virtual privada (VPC)](https://youtu.be/Myz7-Mi4sq0)
 
 Amazon VPC le permite lanzar recursos de AWS en la red virtual que ha definido, lo que se conoce como una nube virtual privada (VPC). Los tipos de instancias EC2 más recientes requiere que lance las instancias en una VPC. Si dispone de una VPC predeterminada, puede omitir esta sección y pasar a la siguiente tarea [Creación de un grupo de seguridad](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html#create-a-base-security-group). Para determinar si tiene una VPC predeterminada, abra la consola de Amazon EC2 y busque **Default VPC (VPC predeterminada)** en **Account Attributes (Atributos de cuenta)** en el panel. Si no tiene una VPC predeterminada en el panel, puede crear una VPC no predeterminada siguiendo los pasos que se indican a continuación.
 
@@ -153,6 +153,8 @@ Amazon VPC le permite lanzar recursos de AWS en la red virtual que ha definido, 
 5. En la página **Step 2: VPC with a Single Public Subnet (Paso 2: VPC con una única subred pública)**, escriba un nombre fácil de recordar para la VPC en el campo **VPC name (Nombre de la VPC)**. Deje los valores predeterminados en las demás opciones de configuración y elija **Create VPC (Crear VPC)**. En la página de confirmación, elija **OK (Aceptar)**.
 
 Para obtener más información sobre las VPC, consulte la [Guía del usuario de Amazon VPC](https://docs.aws.amazon.com/es_es/vpc/latest/userguide/what-is-amazon-vpc.html).
+
+[Ver video](https://youtu.be/Myz7-Mi4sq0)
 
 # Creación de un grupo de seguridad
 
