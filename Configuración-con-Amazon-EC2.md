@@ -80,13 +80,13 @@ Puede usar este mismo proceso para crear más grupos y usuarios y para conceder 
 
 Para iniciar sesión como este nuevo usuario de IAM, cierre la sesión de la consola de AWS y después utilice la siguiente dirección URL, donde _su_id_de_cuenta_de_aws_ es su número de cuenta de AWS sin los guiones (por ejemplo, si su número de cuenta de AWS es 1234-5678-9012, su ID de cuenta de AWS será 123456789012):
 
-`https://your_aws_account_id.signin.aws.amazon.com/console/`
+       https://your_aws_account_id.signin.aws.amazon.com/console/
 
 Especifique el nombre de usuario de IAM (no su dirección de correo electrónico) y la contraseña que acaba de crear. Cuando haya iniciado sesión, en la barra de navegación se mostrará "_su_nombre_de_usuario @ su_id_de_cuenta_de_aws_".
 
 Si no desea que la dirección URL de la página de inicio de sesión contenga el ID de su cuenta de AWS, puede crear un alias de cuenta. En la consola de IAM, elija **Dashboard (Panel)** en el panel de navegación. En el panel, elija **Customize (Personalizar)** y especifique un alias, como el nombre de su empresa. Para iniciar sesión después de crear un alias de cuenta, use la siguiente dirección URL:
 
-`https://your_account_alias.signin.aws.amazon.com/console/`
+       https://your_account_alias.signin.aws.amazon.com/console/
 
 Para verificar el enlace de inicio de sesión de los usuarios de IAM de su cuenta, abra la consola de y compruebe **el enlace de inicio de sesión de los usuarios de IAM** en el panel.
 
@@ -126,7 +126,7 @@ Esta es la única oportunidad para guardar el archivo de clave privada. Deberá 
 
 8. Si va a usar un cliente SSH en un equipo Mac o Linux para conectarse a su instancia de Linux, utilice el comando a continuación para establecer los permisos de su archivo de clave privada de manera que solo usted pueda leerlo.
 
-`chmod 400 your_user_name-key-pair-region_name.pem`
+       chmod 400 your_user_name-key-pair-region_name.pem
 
 Si no configura estos permisos, no podrá conectarse a la instancia con este par de claves. Para obtener más información, consulte [Error: Unprotected Private Key File](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#troubleshoot-unprotected-key).
 
@@ -281,32 +281,24 @@ Para conectarse a la instancia de Linux mediante un cliente SSH, use el siguient
 
 1. En una ventana de terminal, utilice el comando ssh para conectarse a la instancia. Especifique el archivo de clave privada (.pem), el nombre de usuario de la AMI y el nombre de DNS público de la instancia. Por ejemplo, si ha utilizado Ubuntu el nombre de usuario es `ubuntu`, o si es Amazon Linux 2 o la AMI de Amazon Linux, el nombre de usuario es `ec2-user`. Para obtener más información acerca de cómo buscar el nombre de usuario de una AMI y el nombre de DNS de una instancia, consulte [Obtenga información sobre su instancia](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/connection-prereqs.html#connection-prereqs-get-info-about-instance).
 
-`ssh -i /path/chicharrones-key-pairs-sa-east-1.pem ubuntu@ec2-54-233-65-80.sa-east-1.compute.amazonaws.com`
-
-`ssh -i /path/my-key-pair.pem ec2-user@ec2-198-51-100-1.compute-1.amazonaws.com`
+       ssh -i /path/chicharrones-key-pairs-sa-east-1.pem ubuntu@ec2-54-233-65-80.sa-east-1.compute.amazonaws.com
 
 Debería ver una respuesta como lo siguiente:
 
-`The authenticity of host 'ec2-198-51-100-1.compute-1.amazonaws.com (10.254.142.33)'` 
-
-`can't be established.`
-
-`RSA key fingerprint is 1f:51:ae:28:bf:89:e9:d8:1f:25:5d:37:2d:7d:b8:ca:9f:f5:f1:6f.`
-
-`Are you sure you want to continue connecting (yes/no)?`
+       The authenticity of host 'ec2-54-233-65-80.sa-east-1.compute.amazonaws.com (10.254.142.33)'` 
+       can't be established.
+       RSA key fingerprint is 1f:51:ae:28:bf:89:e9:d8:1f:25:5d:37:2d:7d:b8:ca:9f:f5:f1:6f.
+       Are you sure you want to continue connecting (yes/no)?
 
 2. (Solo IPv6) También puede conectarse a la instancia mediante su dirección IPv6. Especifique el comando ssh con la ruta al archivo de clave privada (.pem), el nombre de usuario adecuado y la dirección IPv6. Por ejemplo, si ha utilizado Ubuntu el nombre de usuario es `ubuntu`, si se utilizado Amazon Linux 2 o la AMI de Amazon Linux, el nombre de usuario es `ec2-user`.
 
-`ssh -i /path/chicharrones-key-pairs-sa-east-1.pem ubuntu@2001:db8:1234:1a00:9691:9503:25ad:1761`
-
-`ssh -i /path/my-key-pair.pem ec2-user@2001:db8:1234:1a00:9691:9503:25ad:1761`
+       ssh -i /path/chicharrones-key-pairs-sa-east-1.pem ubuntu@2001:db8:1234:1a00:9691:9503:25ad:1761
 
 3. (Opcional) Verifique que la huella digital en la alerta de seguridad coincide con la huella digital que obtuvo anteriormente en (Opcional) Obtenga la huella digital de la instancia. Si estas huellas digitales no coinciden, alguien podría intentar un ataque man-in-the-middle (MITM). Si coinciden, continúe con el siguiente paso.
 
 4. Escriba yes. Debería ver una respuesta como lo siguiente:
 
-`Warning: Permanently added 'ec2-54-233-65-80.sa-east-1.compute.amazonaws.com' (RSA)`
-
-`to the list of known hosts.`
+       Warning: Permanently added 'ec2-54-233-65-80.sa-east-1.compute.amazonaws.com' (RSA)
+       to the list of known hosts.
 
 [Ver video](https://youtu.be/UuPJnvcdPi8)
