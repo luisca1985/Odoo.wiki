@@ -28,20 +28,20 @@ Cambie a la cuenta de **postgres** dentro de su servidor
 
 Cambie a la cuenta de postgres dentro de servidor escribiendo:
 
-       $ sudo -i -u postgres
+    $ sudo -i -u postgres
 
 You can now access a Postgres prompt immediately by typing:
 
 Ahora puede acceder a un Postgres prompt de manera inmediata escribiendo:
 
-       $ psql
+    $ psql
 
 
 Esto lo conectará al PostgreSQL prompt, y desde aquí puede interactuar con el sistema de administración de la base de datos de inmediato.
 
 Puede salir del PostgreSQL prompt escribiendo:
 
-       postgres=# \q
+    postgres=# \q
 
 Esto lo llevara de vuelta al `postgres` command prompt de Linux.
 
