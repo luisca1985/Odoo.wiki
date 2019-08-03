@@ -92,7 +92,7 @@ Para obtener más información acerca de IAM, consulte [IAM y Amazon EC2](https:
 
 [Ver video](https://youtu.be/UN4w_EvlzNY)
 
-# Creación de un par de claves
+# [Creación de un par de claves](https://youtu.be/j-g866HB8OQ)
 
 AWS utiliza una criptografía de clave pública para proteger la información de acceso de la instancia. Una instancia de Linux no tiene contraseñas; en su lugar, se utiliza un par de claves para iniciar sesión en su instancia de manera segura. Usted especifica el nombre del par de claves cuando lanza la instancia, luego proporciona la clave privada cuando inicia sesión con SSH.
 
@@ -133,6 +133,8 @@ Para obtener más información, consulte [Pares de claves de Amazon EC2](https:/
 **Para conectarse a la instancia mediante el par de claves**
 
 Para conectarse a la instancia de Linux desde un equipo que ejecute Mac o Linux, especificará el archivo .pem a su cliente SSH con la opción -i y la ruta a su clave privada.
+
+[Ver video](https://youtu.be/j-g866HB8OQ)
 
 # Crear una nube virtual privada (VPC)
 
