@@ -200,7 +200,7 @@ Para obtener más información, consulte [Grupos de seguridad de Amazon EC2 para
 
 [Ver video](https://youtu.be/jjhJc1rmbSI)
 
-# Lanzamiento de una instancia
+# [Lanzamiento de una instancia](https://youtu.be/py4YCJy0HUw)
 
 Puede lanzar una instancia de Linux mediante la Consola de administración de AWS, tal como se describe en el procedimiento siguiente. Este tutorial tiene por objetivo ayudarle a lanzar su primera instancia rápidamente, por lo que no cubre todas las opciones posibles. Para obtener más información sobre las opciones avanzadas, consulte [Lanzamiento de una instancia](https://docs.aws.amazon.com/es_es/AWSEC2/latest/UserGuide/launching-instance.html).
 
@@ -241,6 +241,8 @@ Cuando esté listo, seleccione la casilla de confirmación y después elija **La
 10. Puede ver el estado del lanzamiento en la pantalla **Instances (Instancias)**. La instancia tarda poco tiempo en lanzarse. Al lanzar una instancia, su estado inicial es pending. Una vez iniciada la instancia, el estado cambia a running y recibe un nombre de DNS público. (Si la columna **Public DNS (IPv4) (DNS público (IPv4))** está oculta, elija **Show/Hide Columns (Mostrar/ocultar columnas)** (el icono con forma de engranaje) en la esquina superior derecha de la página y, a continuación, seleccione **Public DNS (IPv4) (DNS público (IPv4))**).
 
 11. Puede que transcurran unos minutos hasta que la instancia esté lista para conectarse a ella. Compruebe que la instancia haya superado las comprobaciones de estado; puede ver esta información en la columna **Status Checks**.
+
+[Ver video](https://youtu.be/py4YCJy0HUw)
 
 # Conexión con la instancia de Linux
 
