@@ -2,7 +2,7 @@
 
 Fuente: [How To Install and Use PostgreSQL on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-18-04)
 
-## Instalación de PostgreSQL
+## [Instalación de PostgreSQL](https://youtu.be/3PzaD1x5P0E)
 
 Los repositorios por defecto de Ubuntu contienen paquetes Postgres, por lo tanto puedes instalarlos utilizando el sistema apt packaging.
 
@@ -10,6 +10,8 @@ Dado que es la primera vez que se utiliza apt en esta sesión,se debe refrescar 
 
     sudo apt update
     sudo apt install postgresql postgresql-contrib
+
+[Ver video](https://youtu.be/3PzaD1x5P0E)
 
 ## Utilizando Roles y Bases de Datos de Postgres
 
@@ -20,7 +22,6 @@ Dentro de la instalación, Postgres está configurado como identidad de autentic
 El proceso de instalación crea una cuenta de usuario llamada postgres que está asociada con el rol por defecto de Postgres. Con el fin de utilizar Postgres, puede iniciar sesión utilizando dicha cuenta.
 
 Hay algunas formas para utilizar esta cuenta para acceder a Postgres.
-
 
 ### Cambiar a la cuenta de postgres
 
@@ -36,7 +37,6 @@ Ahora puede acceder a un Postgres prompt de manera inmediata escribiendo:
 
     $ psql
 
-
 Esto lo conectará al PostgreSQL prompt, y desde aquí puede interactuar con el sistema de administración de la base de datos de inmediato.
 
 Puede salir del PostgreSQL prompt escribiendo:
@@ -45,7 +45,7 @@ Puede salir del PostgreSQL prompt escribiendo:
 
 Esto lo llevara de vuelta al `postgres` command prompt de Linux.
 
-### Acceder a un Postgres prompt sin cambiar de cuenta
+### [Acceder a un Postgres prompt sin cambiar de cuenta](https://youtu.be/3PzaD1x5P0E)
 
 También puede ejecutar el comando que desee con la cuenta de **postgres** directamente con `sudo`.
 
@@ -61,3 +61,5 @@ Esto lo registrará directamente en Postgres sin el shell `bash` intermedio.
 Nuevamente, puede salir de la sesión interactiva de Postgres escribiendo:
 
     postgres=# \q
+
+[Ver video](https://youtu.be/3PzaD1x5P0E)
