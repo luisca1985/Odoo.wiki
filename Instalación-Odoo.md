@@ -56,8 +56,6 @@ Por ejemplo, en el último ejemplo, se le indicó que llegara al prompt de Postg
 
     $ sudo -u postgres psql
 
-This will log you directly into Postgres without the intermediary bash shell in between.
-
 Esto lo registrará directamente en Postgres sin el shell `bash` intermedio.
 
 Nuevamente, puede salir de la sesión interactiva de Postgres escribiendo:
