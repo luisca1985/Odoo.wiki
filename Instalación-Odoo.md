@@ -2,7 +2,7 @@
 
 Fuente: [How To Install and Use PostgreSQL on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-18-04)
 
-## [Instalación de PostgreSQL](https://youtu.be/3PzaD1x5P0E)
+## [Instalación de PostgreSQL](https://youtu.be/pmmd6ZCTriE)
 
 Los repositorios por defecto de Ubuntu contienen paquetes Postgres, por lo tanto puedes instalarlos utilizando el sistema apt packaging.
 
@@ -11,7 +11,7 @@ Dado que es la primera vez que se utiliza apt en esta sesión,se debe refrescar 
     sudo apt update
     sudo apt install postgresql postgresql-contrib
 
-[Ver video](https://youtu.be/3PzaD1x5P0E)
+[Ver video](https://youtu.be/pmmd6ZCTriE)
 
 ## Utilizando Roles y Bases de Datos de Postgres
 
@@ -45,14 +45,11 @@ Puede salir del PostgreSQL prompt escribiendo:
 
 Esto lo llevara de vuelta al `postgres` command prompt de Linux.
 
-### [Acceder a un Postgres prompt sin cambiar de cuenta](https://youtu.be/3PzaD1x5P0E)
+### [Acceder a un Postgres prompt sin cambiar de cuenta](https://youtu.be/pmmd6ZCTriE)
 
 También puede ejecutar el comando que desee con la cuenta de **postgres** directamente con `sudo`.
 
-For instance, in the last example, you were instructed to get to the Postgres prompt by first switching to the postgres user and then running psql to open the Postgres prompt. You could do this in one step by running the single command psql as the postgres user with sudo, like this:
-
-
-Por ejemplo, en el último ejemplo, se le indicó que llegara al prompt de Postgres cambiando primero al usuario **postgres** y luego ejecutando `psql` para abrir el indicador de Postgres. Puede hacer esto en un solo paso ejecutando el comando único `psql` como usuario de **postgres** con `sudo`, de esta manera:
+Por ejemplo, en lo último, se le indicó que llegara al prompt de Postgres cambiando primero al usuario **postgres** y luego ejecutando `psql` para abrir el indicador de Postgres. Puede hacer esto en un solo paso ejecutando el comando único `psql` como usuario de **postgres** con `sudo`, de esta manera:
 
     $ sudo -u postgres psql
 
@@ -62,7 +59,7 @@ Nuevamente, puede salir de la sesión interactiva de Postgres escribiendo:
 
     postgres=# \q
 
-[Ver video](https://youtu.be/3PzaD1x5P0E)
+[Ver video](https://youtu.be/pmmd6ZCTriE)
 
 # Python
 
