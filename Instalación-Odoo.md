@@ -66,6 +66,34 @@ Nuevamente, puede salir de la sesión interactiva de Postgres escribiendo:
 
 # Python
 
+## Instalar Python
+
+Fuente: [How to Install Pip on Ubuntu 18.04](https://linuxize.com/post/how-to-install-pip-on-ubuntu-18.04/)
+
+### Instalar pip para Python 2
+
+Python 2 no está instalado por defecto en Ubuntu 18.04. Para instalar Python 2 y pip para Python 2, complete los siguientes pasos:
+
+1. Actualice el índice del paquete ejecutando el siguiente comando:
+
+       $ sudo apt update
+
+2. Instale pip para Python 2 con:
+
+       $ sudo apt install python-pip
+
+    El comando anterior instalará Python2, Pip y todas las dependencias necesarias para construir módulos de Python.
+
+3. Verifique la instalación imprimiendo la versión de pip:
+
+       $ pip --version
+
+   
+   La versión puede variar, pero se verá más o menos así:
+
+       Output
+       pip 9.0.1 from /usr/lib/python2.7/dist-packages (python 2.7)
+
 ## Librerías de Python
 
 Fuente: [Odoo 10 iusse on ubuntu 18.04](https://www.odoo.com/es_ES/forum/ayuda-1/question/odoo-10-iusse-on-ubuntu-18-04-142313)
