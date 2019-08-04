@@ -134,3 +134,12 @@ Ahora se puede visitar el sistema Odoo desde el puerto 8069 y el puerto 80.
 
      http://[your-vultr-instance-IP]:8069
      http://[your-vultr-instance-IP]
+
+### Configuración Odoo
+
+El archivo de configuración se puede encontrar en `/etc/odoo/odoo.conf`
+
+Cuando se edita el archivo de configuración, Odoo debe reiniciarse utilizando `service`:
+
+    $ sudo service odoo restart
+    Restarting odoo: ok
