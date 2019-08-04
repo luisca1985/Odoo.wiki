@@ -64,6 +64,24 @@ Nuevamente, puede salir de la sesión interactiva de Postgres escribiendo:
 
 [Ver video](https://youtu.be/3PzaD1x5P0E)
 
+# Python
+
+## Librerías de Python
+
+Fuente: [Odoo 10 iusse on ubuntu 18.04](https://www.odoo.com/es_ES/forum/ayuda-1/question/odoo-10-iusse-on-ubuntu-18-04-142313)
+
+Si ha descargado el paquete odoo_10.0.latest_all.deb del sitio odoo.com en Linux Ubuntu 18.04, y cuando intenta instalar el paquete .deb con apt-get, recibe un mensaje de error que dice que las bibliotecas "python-imaging" y "python-pypdf" no son instalables.
+
+Puede actualizar su biblioteca de Python una por una. Por ejemplo:
+
+    pip install pyPdf
+    pip install python-pillow
+    pip install python-pypdf2
+
+También puede utilizar:
+
+    apt-get install python3-pypdf2
+
 # Odoo 10 Community
 
 Fuente: [Installing Odoo 10 Community on Ubuntu 16.04](https://www.vultr.com/docs/installing-odoo-10-community-on-ubuntu-16-04)
