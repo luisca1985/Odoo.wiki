@@ -99,36 +99,49 @@ Una vez que se haya configurado la base de datos, accederá a la interfaz de usu
 
 ### Instalar Nginx para facilitar el acceso del usuario
 
+Fuente: [0
+run odoo with nginx at port 80](https://www.digitalocean.com/community/questions/run-odoo-with-nginx-at-port-80)
+
 Puede redirigir el tráfico en el `puerto HTTP (80)` y el `puerto HTTPS (443)` a Odoo (que se ejecuta en el `puerto 8069`) para que los usuarios ya no tengan que agregar el número de `puerto 8069` cada vez que acceden al sistema. El uso de Nginx también le permite asegurar Odoo usando un certificado SSL, el proceso para instalar un certificado SSL para Nginx se describe [aquí](https://www.vultr.com/docs/how-to-secure-your-nginx-powered-website-using-ssl-and-secure-ciphers).
 
 **Instalar Nginx**
 
-    sudo apt-get install nginx
+    $ sudo apt-get install nginx
 
 Editar el archivo de configuración del sitio Nginx usando un editor de texto, como nano.
 
     nano /etc/nginx/sites-available/default
 
-Encontrar las siguientes dos líneas.
+Encontrar las siguientes líneas.
 
     location / {
+        try_files $uri $uri/ =404;
     }
 
 Agregar el siguiente segmento.
 
     location / {
-        proxy_pass http://127.0.0.1:8069;
-        proxy_redirect off;
+        proxy_pass http://localhost:8069;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
         proxy_set_header Host $host;
-        proxy_set_header X-Real-IP $remote_addr;
-        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_cache_bypass $http_upgrade;
     }
 
-Reiniciar Nginx y configurarlo para que se inicie automáticamente cuando se inicie el sistema.
+Guarde el archivo y cierre su editor de texto. Puede verificar los archivos de configuración de Nginx para asegurarse de que estén escritos correctamente:
 
-    systemctl restart nginx
-    systemctl start nginx
+    $ sudo nginx -t
+
+Debería ver resultados que mencionan que las pruebas se pasan con éxito.
+
+    Output
+    nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+    nginx: configuration file /etc/nginx/nginx.conf test is successful
+
+Por último, para poner cambios en el efecto, vuelva a cargar Nginx.
+
+    $ sudo systemctl reload nginx
 
 Ahora se puede visitar el sistema Odoo desde el puerto 8069 y el puerto 80.
 
