@@ -65,9 +65,9 @@ Nuevamente, puede salir de la sesión interactiva de Postgres escribiendo:
 
 Fuente: [Installing Odoo 10 Community on Ubuntu 16.04](https://www.vultr.com/docs/installing-odoo-10-community-on-ubuntu-16-04)
 
-## [Instalación Odoo 10 Community](https://youtu.be/VTNQGacm-iU)
+## Instalación Odoo 10 Community
 
-### Agregar el repositorio de paquetes de Odoo
+### [Agregar el repositorio de paquetes de Odoo](https://youtu.be/VTNQGacm-iU)
 
 Esto le permite instalar y actualizar Odoo sin tener que configurar todas las dependencias manualmente.
 
@@ -75,7 +75,7 @@ Esto le permite instalar y actualizar Odoo sin tener que configurar todas las de
     sudo echo "deb http://nightly.odoo.com/10.0/nightly/deb/ ./" >> /etc/apt/sources.list.d/odoo.list
     sudo apt-get update
 
-### Instalar Odoo
+### [Instalar Odoo](https://youtu.be/VTNQGacm-iU)
 
 Para instalar Odoo ingrese el siguiente comando:
 
@@ -83,7 +83,7 @@ Para instalar Odoo ingrese el siguiente comando:
 
 [Ver video](https://youtu.be/VTNQGacm-iU)
 
-### Configurar Odoo
+### [Configurar Odoo](https://youtu.be/7A_M06i2ZgQ)
 
 Ahora puede acceder a Odoo usando su navegador web en la siguiente dirección.
 
