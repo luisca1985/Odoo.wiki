@@ -97,10 +97,9 @@ Una vez que se haya configurado la base de datos, accederá a la interfaz de usu
 
 [Ver video](https://youtu.be/VTNQGacm-iU)
 
-### Instalar Nginx para facilitar el acceso del usuario
+### [Instalar Nginx para facilitar el acceso del usuario](https://youtu.be/XiCA0nfxBc8)
 
-Fuente: [0
-run odoo with nginx at port 80](https://www.digitalocean.com/community/questions/run-odoo-with-nginx-at-port-80)
+Fuente: [run odoo with nginx at port 80](https://www.digitalocean.com/community/questions/run-odoo-with-nginx-at-port-80)
 
 Puede redirigir el tráfico en el `puerto HTTP (80)` y el `puerto HTTPS (443)` a Odoo (que se ejecuta en el `puerto 8069`) para que los usuarios ya no tengan que agregar el número de `puerto 8069` cada vez que acceden al sistema. El uso de Nginx también le permite asegurar Odoo usando un certificado SSL, el proceso para instalar un certificado SSL para Nginx se describe [aquí](https://www.vultr.com/docs/how-to-secure-your-nginx-powered-website-using-ssl-and-secure-ciphers).
 
@@ -147,6 +146,8 @@ Ahora se puede visitar el sistema Odoo desde el puerto 8069 y el puerto 80.
 
      http://[your-vultr-instance-IP]:8069
      http://[your-vultr-instance-IP]
+
+[Ver video](https://youtu.be/XiCA0nfxBc8)
 
 ### Configuración Odoo
 
