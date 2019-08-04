@@ -95,34 +95,40 @@ Elija un nombre para la base de datos que creará Odoo, ingrese su dirección de
 
 Una vez que se haya configurado la base de datos, accederá a la interfaz de usuario de Odoo, donde puede personalizar su sistema Odoo instalando aplicaciones.
 
-### Step 6: Install Nginx to facilitate user access
-You can redirect traffic on the default HTTP port (80) and the default HTTPS port (443) to Odoo (running on port 8069) so that users no longer have to add the port number 8069 every time they access the system. Using Nginx also enables you to secure Odoo using an SSL certificate, the process to install an SSL certificate for Nginx is described here.
+### Instalar Nginx para facilitar el acceso del usuario
 
-Install Nginx.
+Puede redirigir el tráfico en el `puerto HTTP (80)` y el `puerto HTTPS (443)` a Odoo (que se ejecuta en el `puerto 8069`) para que los usuarios ya no tengan que agregar el número de `puerto 8069` cada vez que acceden al sistema. El uso de Nginx también le permite asegurar Odoo usando un certificado SSL, el proceso para instalar un certificado SSL para Nginx se describe [aquí](https://www.vultr.com/docs/how-to-secure-your-nginx-powered-website-using-ssl-and-secure-ciphers).
 
-sudo apt-get install nginx
-Edit the Nginx site configuration file using a text editor, such as nano.
+**Instalar Nginx**
 
-nano /etc/nginx/sites-available/default
-Find the following two lines.
+    sudo apt-get install nginx
 
-location / {
-}
-Add the following segment.
+Editar el archivo de configuración del sitio Nginx usando un editor de texto, como nano.
 
-location / {
-    proxy_pass http://127.0.0.1:8069;
-    proxy_redirect off;
-    proxy_set_header Host $host;
-    proxy_set_header X-Real-IP $remote_addr;
-    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_set_header X-Forwarded-Proto $scheme;
-}
-Restart Nginx and set it to start automatically when the system boots.
+    nano /etc/nginx/sites-available/default
 
-systemctl restart nginx
-systemctl start nginx
-You can now visit the Odoo system from both port 8069 and port 80.
+Encontrar las siguientes dos líneas.
 
-http://[your-vultr-instance-IP]:8069
-http://[your-vultr-instance-IP]
+    location / {
+    }
+
+Agregar el siguiente segmento.
+
+    location / {
+        proxy_pass http://127.0.0.1:8069;
+        proxy_redirect off;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+
+Reiniciar Nginx y configurarlo para que se inicie automáticamente cuando se inicie el sistema.
+
+    systemctl restart nginx
+    systemctl start nginx
+
+Ahora se puede visitar el sistema Odoo desde el puerto 8069 y el puerto 80.
+
+     http://[your-vultr-instance-IP]:8069
+     http://[your-vultr-instance-IP]
