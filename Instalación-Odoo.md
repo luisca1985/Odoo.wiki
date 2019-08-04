@@ -61,52 +61,6 @@ Nuevamente, puede salir de la sesión interactiva de Postgres escribiendo:
 
 [Ver video](https://youtu.be/pmmd6ZCTriE)
 
-# Python
-
-## Instalar Python
-
-Fuente: [How to Install Pip on Ubuntu 18.04](https://linuxize.com/post/how-to-install-pip-on-ubuntu-18.04/)
-
-### Instalar pip para Python 2
-
-Python 2 no está instalado por defecto en Ubuntu 18.04. Para instalar Python 2 y pip para Python 2, complete los siguientes pasos:
-
-1. Actualice el índice del paquete ejecutando el siguiente comando:
-
-       $ sudo apt update
-
-2. Instale pip para Python 2 con:
-
-       $ sudo apt install python-pip
-
-    El comando anterior instalará Python2, Pip y todas las dependencias necesarias para construir módulos de Python.
-
-3. Verifique la instalación imprimiendo la versión de pip:
-
-       $ pip --version
-
-   
-   La versión puede variar, pero se verá más o menos así:
-
-       Output
-       pip 9.0.1 from /usr/lib/python2.7/dist-packages (python 2.7)
-
-## Librerías de Python
-
-Fuente: [Odoo 10 iusse on ubuntu 18.04](https://www.odoo.com/es_ES/forum/ayuda-1/question/odoo-10-iusse-on-ubuntu-18-04-142313)
-
-Si ha descargado el paquete odoo_10.0.latest_all.deb del sitio odoo.com en Linux Ubuntu 18.04, y cuando intenta instalar el paquete .deb con apt-get, recibe un mensaje de error que dice que las bibliotecas "python-imaging" y "python-pypdf" no son instalables.
-
-Puede actualizar su biblioteca de Python una por una. Por ejemplo:
-
-    pip install pyPdf
-    pip install python-pillow
-    pip install python-pypdf2
-
-También puede utilizar:
-
-    apt-get install python3-pypdf2
-
 # Odoo 10 Community
 
 Fuente: [Installing Odoo 10 Community on Ubuntu 16.04](https://www.vultr.com/docs/installing-odoo-10-community-on-ubuntu-16-04)
@@ -128,3 +82,47 @@ Para instalar Odoo ingrese el siguiente comando:
     sudo apt-get install odoo
 
 [Ver video](https://youtu.be/VTNQGacm-iU)
+
+### Configurar Odoo
+
+Ahora puede acceder a Odoo usando su navegador web en la siguiente dirección.
+
+    http://[your-vultr-instance-IP]:8069
+
+Reemplace `[your-vultr-server-IP]` con la dirección IP de su instancia Vultr y no olvide agregar el número de puerto `8069` al final de la dirección.
+
+Elija un nombre para la base de datos que creará Odoo, ingrese su dirección de correo electrónico y elija una contraseña para el usuario `admin`. continúe haciendo clic en el botón `Create database (Crear base de datos)`.
+
+Una vez que se haya configurado la base de datos, accederá a la interfaz de usuario de Odoo, donde puede personalizar su sistema Odoo instalando aplicaciones.
+
+### Step 6: Install Nginx to facilitate user access
+You can redirect traffic on the default HTTP port (80) and the default HTTPS port (443) to Odoo (running on port 8069) so that users no longer have to add the port number 8069 every time they access the system. Using Nginx also enables you to secure Odoo using an SSL certificate, the process to install an SSL certificate for Nginx is described here.
+
+Install Nginx.
+
+sudo apt-get install nginx
+Edit the Nginx site configuration file using a text editor, such as nano.
+
+nano /etc/nginx/sites-available/default
+Find the following two lines.
+
+location / {
+}
+Add the following segment.
+
+location / {
+    proxy_pass http://127.0.0.1:8069;
+    proxy_redirect off;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+}
+Restart Nginx and set it to start automatically when the system boots.
+
+systemctl restart nginx
+systemctl start nginx
+You can now visit the Odoo system from both port 8069 and port 80.
+
+http://[your-vultr-instance-IP]:8069
+http://[your-vultr-instance-IP]
