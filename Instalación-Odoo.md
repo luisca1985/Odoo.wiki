@@ -151,28 +151,11 @@ Ahora se puede visitar el sistema Odoo desde el puerto 8069 y el puerto 80.
 
 ### Instalar wkhtmltopdf Ubuntu 16.04
 
-Fuente: [Instalar wkhtmltopdf Ubuntu 16.04](https://odootips.com/instalar-wkhtmltopdf-ubuntu-16-04-974f4139e075)
+Fuente: [wkhtmltopdf 0.12.5 - Ubuntu 16.04 x64](https://gist.github.com/srmds/2507aa3bcdb464085413c650fe42e31d)
 
-Para instalar wkhtmltopdf debemos dirigirnos a: https://wkhtmltopdf.org/downloads.html
-
-Obtenemos la URL de la última versión estable. En este momento la url de la versión estable es: 
-
-https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.4/wkhtmltox-0.12.4_linux-generic-amd64.tar.xz
-
-En la terminal tipeamos:
-
-    $ wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.4/wkhtmltox-0.12.4_linux-generic-amd64.tar.xz
-
-luego debemos descomprimir y mover los archivos necesarios a la ruta `/usr/local/bin/`:
-
-    $ tar -xvf wkhtmltox-0.12.4_linux-generic-i386.tar.xz
-    $ sudo mv wkhtmltox/bin/* /usr/local/bin/
-
-por último probamos si se instaló correctamente:
-
-    $ wkhtmltopdf https://www.openerp.com openerp.pdf
-
-Para ver el cambio en Odoo reiniciamos el servicio y eso es todo.
+    $ wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wkhtmltox_0.12.5-1.xenial_amd64.deb
+    $ sudo dpkg -i wkhtmltox_0.12.5-1.xenial_amd64.deb
+    $ sudo apt -f install
 
 ### Configuración Odoo
 
