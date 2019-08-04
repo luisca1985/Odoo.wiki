@@ -111,7 +111,7 @@ También puede utilizar:
 
 Fuente: [Installing Odoo 10 Community on Ubuntu 16.04](https://www.vultr.com/docs/installing-odoo-10-community-on-ubuntu-16-04)
 
-## Instalación Odoo 10 Community
+## [Instalación Odoo 10 Community](https://youtu.be/VTNQGacm-iU)
 
 ### Agregar el repositorio de paquetes de Odoo
 
@@ -126,3 +126,5 @@ Esto le permite instalar y actualizar Odoo sin tener que configurar todas las de
 Para instalar Odoo ingrese el siguiente comando:
 
     sudo apt-get install odoo
+
+[Ver video](https://youtu.be/VTNQGacm-iU)
