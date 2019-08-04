@@ -95,6 +95,8 @@ Elija un nombre para la base de datos que creará Odoo, ingrese su dirección de
 
 Una vez que se haya configurado la base de datos, accederá a la interfaz de usuario de Odoo, donde puede personalizar su sistema Odoo instalando aplicaciones.
 
+[Ver video](https://youtu.be/VTNQGacm-iU)
+
 ### Instalar Nginx para facilitar el acceso del usuario
 
 Puede redirigir el tráfico en el `puerto HTTP (80)` y el `puerto HTTPS (443)` a Odoo (que se ejecuta en el `puerto 8069`) para que los usuarios ya no tengan que agregar el número de `puerto 8069` cada vez que acceden al sistema. El uso de Nginx también le permite asegurar Odoo usando un certificado SSL, el proceso para instalar un certificado SSL para Nginx se describe [aquí](https://www.vultr.com/docs/how-to-secure-your-nginx-powered-website-using-ssl-and-secure-ciphers).
