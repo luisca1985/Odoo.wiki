@@ -232,6 +232,14 @@ P13
 
 P14
 
+    # Add index.php to the list if you are using PHP
+    index index.html index.htm index.nginx-debian.html;
+    
+    server_name chicharronesdelabuelo.com www.chicharronesdelabuelo.com;
+
+
+P15
+
     root@ip-172-31-4-14:/etc/nginx/sites-available# nginx -t
     nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
     nginx: configuration file /etc/nginx/nginx.conf test is successful
