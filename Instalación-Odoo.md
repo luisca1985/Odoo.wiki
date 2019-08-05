@@ -181,7 +181,11 @@ P6
     root@ip-172-31-4-14:/etc/nginx/sites-available# ls
     default
 
-P7 comentar `location`
+P7
+
+    root@ip-172-31-4-14:/etc/nginx/sites-available# nano default 
+
+P8
 
     # Add index.php to the list if you are using PHP
     index index.html index.htm index.nginx-debian.html;
@@ -203,6 +207,12 @@ P7 comentar `location`
         proxy_set_header Host $host;
         proxy_cache_bypass $http_upgrade;
     }
+
+P8
+
+    root@ip-172-31-4-14:/etc/nginx/sites-available# nginx -t
+    nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+    nginx: configuration file /etc/nginx/nginx.conf test is successful
 
 
 
