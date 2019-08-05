@@ -150,7 +150,40 @@ Ahora se puede visitar el sistema Odoo desde el puerto 8069 y el puerto 80.
 [Ver video](https://youtu.be/XiCA0nfxBc8)
 
 ### Odoo on Nginx without 8069 and SSL Secure Certificate
+
 [https://www.youtube.com/watch?v=7bHSUCKt3SE](https://www.youtube.com/watch?v=7bHSUCKt3SE)
+
+P1
+
+    ubuntu@ip-172-31-4-14:~$ cat /etc/rc.local
+
+P2
+
+    root@ip-172-31-4-14:~# apt install nginx
+
+P3
+
+    root@ip-172-31-4-14:~# cd /etc/nginx 
+
+P4
+
+    root@ip-172-31-4-14:/etc/nginx# ls
+    conf.d          koi-utf     nginx.conf    sites-available  uwsgi_params
+    fastcgi.conf    koi-win     proxy_params  sites-enabled    win-utf
+    fastcgi_params  mime.types  scgi_params   snippets
+
+P5
+
+    root@ip-172-31-4-14:/etc/nginx# cd sites-available/
+
+P6
+
+    root@ip-172-31-4-14:/etc/nginx/sites-available# ls
+    default
+
+P7
+
+
 
 ### [Instalar wkhtmltopdf Ubuntu 16.04](https://youtu.be/47fFDLfBtKg)
 
