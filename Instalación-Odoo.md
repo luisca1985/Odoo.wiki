@@ -198,3 +198,6 @@ Cuando se edita el archivo de configuración, Odoo debe reiniciarse utilizando `
 
     $ sudo service odoo restart
     Restarting odoo: ok
+
+# Ajustar Dominio
+[Ver video]()
