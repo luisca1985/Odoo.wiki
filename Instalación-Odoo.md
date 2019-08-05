@@ -414,6 +414,35 @@ P16
        Donating to ISRG / Let's Encrypt:   https://letsencrypt.org/donate
        Donating to EFF:                    https://eff.org/donate-le
 
+P17
+
+    # PORT 8069 to PORT 80
+    location / {
+         proxy_pass http://localhost:8069;
+         proxy_http_version 1.1;
+         proxy_set_header Upgrade $http_upgrade;
+         proxy_set_header Connection 'upgrade';
+         proxy_set_header Host $host;
+         proxy_cache_bypass $http_upgrade;
+    }
+
+P18
+
+    server {
+        if ($host = chicharronesdelabuelo.com) {
+            return 301 https://$host$request_uri;
+        } # managed by Certbot
+    
+        if ($host = www.chicharronesdelabuelo.com) {
+            return 301 https://$host$request_uri;
+        } # managed by Certbot
+    
+            listen 80 default_server;
+            listen [::]:80 default_server;
+    
+            server_name chicharronesdelabuelo.com www.chicharronesdelabuelo.com;
+        return 404; # managed by Certbot
+    }
 
 ### [Instalar wkhtmltopdf Ubuntu 16.04](https://youtu.be/47fFDLfBtKg)
 
