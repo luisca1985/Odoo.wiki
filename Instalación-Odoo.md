@@ -149,7 +149,7 @@ Ahora se puede visitar el sistema Odoo desde el puerto 8069 y el puerto 80.
 
 [Ver video](https://youtu.be/XiCA0nfxBc8)
 
-### Instalar wkhtmltopdf Ubuntu 16.04
+### [Instalar wkhtmltopdf Ubuntu 16.04](https://youtu.be/47fFDLfBtKg)
 
 Fuente: [wkhtmltopdf 0.12.5 - Ubuntu 16.04 x64](https://gist.github.com/srmds/2507aa3bcdb464085413c650fe42e31d)
 
@@ -161,17 +161,7 @@ Fuente: [wkhtmltopdf 0.12.5 - Ubuntu 16.04 x64](https://gist.github.com/srmds/25
 
 Fuente: [Unable to install wk .deb](https://askubuntu.com/questions/651244/unable-to-install-wk-deb/651247)
 
-first of all, if you don't care about version, you can install the package founded in the official Ubuntu repos:
-
-    sudo apt-get install wkhtmltopdf
-
-But if you want to install your specific version above(0.12.2) you should resolve the package dependencies.
-
-first try to run the command:
-
-     sudo apt-get install -f
-
-If this solves it then ok else you have to install each dependency yourself.
+Para solucionar problemas en la instalación como el siguiente, puede instalar gdebi:
 
     dpkg: dependency problems prevent configuration of wkhtmltox:
      wkhtmltox depends on fontconfig; however:
@@ -183,20 +173,22 @@ If this solves it then ok else you have to install each dependency yourself.
      wkhtmltox depends on xfonts-75dpi; however:
       Package xfonts-75dpi is not installed.
 
-From above you can install each dependency yourself
-
-    sudo apt-get install fontconfig
-    sudo apt-get install libjpeg-turbo8
-    sudo apt-get install xfonts-base
-    sudo apt-get install xfonts-75dpi
-
-But an easier solution is to use gdebi.
+Para instalar gdebi
 
     sudo apt-get install gdebi
 
-then you can use it to resolve dependencies:
+Si tienes problemas ingresa:
 
-    sudo gdebi wkhtmltox-0.12.2.1_linux-trusty-amd64.deb
+    sudo apt-get -f install
+
+Y nuevamente `sudo apt-get install gdebi`
+
+Luego utiliza `gdebi` para instalar `wkhtmltox`.
+
+    sudo gdebi wkhtmltox_0.12.5-1.xenial_amd64.deb
+    sudo apt -f install
+
+[Ver video](https://youtu.be/47fFDLfBtKg)
 
 ### Configuración Odoo
 
