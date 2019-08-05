@@ -232,6 +232,33 @@ P13
 
 P14
 
+    root@ip-172-31-4-14:/etc/nginx/sites-available# nginx -t
+    nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+    nginx: configuration file /etc/nginx/nginx.conf test is successful
+    root@ip-172-31-4-14:/etc/nginx/sites-available# ufw status
+    Status: inactive
+        
+    root@ip-172-31-4-14:/etc/nginx/sites-available# cd //
+    root@ip-172-31-4-14://# cd /etc/default/
+    root@ip-172-31-4-14:/etc/default# 
+
+    root@ip-172-31-4-14:/etc/default# ufw allow 'Nginx Full'
+    Rules updated
+    Rules updated (v6)
+    root@ip-172-31-4-14:/etc/default# ufw status
+    Status: inactive
+    root@ip-172-31-4-14:/etc/default# ufw enable
+    Command may disrupt existing ssh connections. Proceed with operation (y|n)? y
+    Firewall is active and enabled on system startup
+    root@ip-172-31-4-14:/etc/default# ufw status
+    Status: active
+    
+    To                         Action      From
+    --                         ------      ----
+    Nginx Full                 ALLOW       Anywhere                  
+    Nginx Full (v6)            ALLOW       Anywhere (v6) 
+
+
 
 
 
