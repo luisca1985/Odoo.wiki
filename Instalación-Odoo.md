@@ -208,13 +208,29 @@ P8
         proxy_cache_bypass $http_upgrade;
     }
 
-P8
+P9
 
     root@ip-172-31-4-14:/etc/nginx/sites-available# nginx -t
     nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
     nginx: configuration file /etc/nginx/nginx.conf test is successful
 
+P10
 
+    root@ip-172-31-4-14:/etc/nginx/sites-available# systemctl reload nginx.service 
+
+P11 Ingresar a
+
+https://letsencrypt.org/es/
+
+P12
+
+    root@ip-172-31-4-14:/etc/nginx/sites-available# apt update 
+
+P13
+
+    root@ip-172-31-4-14:/etc/nginx/sites-available# apt install python-certbot-nginx
+
+P14
 
 
 
