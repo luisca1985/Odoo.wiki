@@ -181,7 +181,31 @@ P6
     root@ip-172-31-4-14:/etc/nginx/sites-available# ls
     default
 
-P7
+P7 comentar `location`
+
+    # Add index.php to the list if you are using PHP
+    index index.html index.htm index.nginx-debian.html;
+
+    server_name _;
+
+    #location / {
+            # First attempt to serve request as file, then
+            # as directory, then fall back to displaying a 404.
+            #try_files $uri $uri/ =404;
+    #}
+    
+    # PORT 8069 to PORT 80
+    location / {
+        proxy_pass http://localhost:8069;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+
+
+
 
 
 
