@@ -158,9 +158,8 @@ Fuente: [wkhtmltopdf 0.12.5 - Ubuntu 16.04 x64](https://gist.github.com/srmds/25
     $ sudo apt -f install
 
 **Problemas de instalación**
-Fuente: [Unable to install wk .deb](https://askubuntu.com/questions/651244/unable-to-install-wk-deb/651247)
 
-7
+Fuente: [Unable to install wk .deb](https://askubuntu.com/questions/651244/unable-to-install-wk-deb/651247)
 
 first of all, if you don't care about version, you can install the package founded in the official Ubuntu repos:
 
