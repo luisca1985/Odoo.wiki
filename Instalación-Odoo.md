@@ -157,6 +157,48 @@ Fuente: [wkhtmltopdf 0.12.5 - Ubuntu 16.04 x64](https://gist.github.com/srmds/25
     $ sudo dpkg -i wkhtmltox_0.12.5-1.xenial_amd64.deb
     $ sudo apt -f install
 
+**Problemas de instalación**
+Fuente: [Unable to install wk .deb](https://askubuntu.com/questions/651244/unable-to-install-wk-deb/651247)
+
+7
+
+first of all, if you don't care about version, you can install the package founded in the official Ubuntu repos:
+
+    sudo apt-get install wkhtmltopdf
+
+But if you want to install your specific version above(0.12.2) you should resolve the package dependencies.
+
+first try to run the command:
+
+     sudo apt-get install -f
+
+If this solves it then ok else you have to install each dependency yourself.
+
+    dpkg: dependency problems prevent configuration of wkhtmltox:
+     wkhtmltox depends on fontconfig; however:
+      Package fontconfig is not installed.
+     wkhtmltox depends on libjpeg-turbo8; however:
+      Package libjpeg-turbo8 is not installed.
+     wkhtmltox depends on xfonts-base; however:
+      Package xfonts-base is not installed.
+     wkhtmltox depends on xfonts-75dpi; however:
+      Package xfonts-75dpi is not installed.
+
+From above you can install each dependency yourself
+
+    sudo apt-get install fontconfig
+    sudo apt-get install libjpeg-turbo8
+    sudo apt-get install xfonts-base
+    sudo apt-get install xfonts-75dpi
+
+But an easier solution is to use gdebi.
+
+    sudo apt-get install gdebi
+
+then you can use it to resolve dependencies:
+
+    sudo gdebi wkhtmltox-0.12.2.1_linux-trusty-amd64.deb
+
 ### Configuración Odoo
 
 El archivo de configuración se puede encontrar en `/etc/odoo/odoo.conf`
