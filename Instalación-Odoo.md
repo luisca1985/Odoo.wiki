@@ -149,7 +149,7 @@ Ahora se puede visitar el sistema Odoo desde el puerto 8069 y el puerto 80.
 
 [Ver video](https://youtu.be/XiCA0nfxBc8)
 
-### Odoo on Nginx without 8069 and SSL Secure Certificate
+### [Odoo on Nginx without 8069 and SSL Secure Certificate](https://youtu.be/E2FPWK81pUc)
 
 [https://www.youtube.com/watch?v=7bHSUCKt3SE](https://www.youtube.com/watch?v=7bHSUCKt3SE)
 
