@@ -258,6 +258,18 @@ P14
     Nginx Full                 ALLOW       Anywhere                  
     Nginx Full (v6)            ALLOW       Anywhere (v6) 
 
+    root@ip-172-31-4-14:/etc/default# ufw allow 'OpenSSH'
+    Rule added
+    Rule added (v6)
+    root@ip-172-31-4-14:/etc/default# ufw status
+    Status: active
+    
+    To                         Action      From
+    --                         ------      ----
+    Nginx Full                 ALLOW       Anywhere                  
+    OpenSSH                    ALLOW       Anywhere                  
+    Nginx Full (v6)            ALLOW       Anywhere (v6)             
+    OpenSSH (v6)               ALLOW       Anywhere (v6)  
 
 
 
