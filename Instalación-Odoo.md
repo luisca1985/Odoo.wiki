@@ -347,6 +347,72 @@ P15
        Donating to ISRG / Let's Encrypt:   https://letsencrypt.org/donate
        Donating to EFF:                    https://eff.org/donate-le
 
+P16
+
+    root@ip-172-31-4-14:/etc/default# certbot --nginx -d chicharronesdelabuelo.com -d 
+    www.chicharronesdelabuelo.com
+    Saving debug log to /var/log/letsencrypt/letsencrypt.log
+    Plugins selected: Authenticator nginx, Installer nginx
+    Starting new HTTPS connection (1): acme-v02.api.letsencrypt.org
+    
+    - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+    You have an existing certificate that contains a portion of the domains you
+    requested (ref: /etc/letsencrypt/renewal/chicharronesdelabuelo.com.conf)
+    
+    It contains these names: chicharronesdelabuelo.com
+    
+    You requested these names for the new certificate: chicharronesdelabuelo.com,
+    www.chicharronesdelabuelo.com.
+    
+    Do you want to expand and replace this existing certificate with the new
+    certificate?
+    - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+    (E)xpand/(C)ancel: E
+    Renewing an existing certificate
+    Performing the following challenges:
+    http-01 challenge for www.chicharronesdelabuelo.com
+    Waiting for verification...
+    Cleaning up challenges
+    Resetting dropped connection: acme-v02.api.letsencrypt.org
+    Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/default
+    Deploying Certificate to VirtualHost /etc/nginx/sites-enabled/default
+    
+    Please choose whether or not to redirect HTTP traffic to HTTPS, removing HTTP access.
+    - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+    1: No redirect - Make no further changes to the webserver configuration.
+    2: Redirect - Make all requests redirect to secure HTTPS access. Choose this for
+    new sites, or if you're confident your site works on HTTPS. You can undo this
+    change by editing your web server's configuration.
+    - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+    Select the appropriate number [1-2] then [enter] (press 'c' to cancel): 2
+    Traffic on port 80 already redirecting to ssl in /etc/nginx/sites-enabled/default
+    No matching insecure server blocks listening on port 80 found.
+    
+    - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+    Your existing certificate has been successfully renewed, and the new certificate
+    has been installed.
+    
+    The new certificate covers the following domains:
+    https://chicharronesdelabuelo.com and https://www.chicharronesdelabuelo.com
+    
+    You should test your configuration at:
+    https://www.ssllabs.com/ssltest/analyze.html?d=chicharronesdelabuelo.com
+    https://www.ssllabs.com/ssltest/analyze.html?d=www.chicharronesdelabuelo.com
+    - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+    
+    IMPORTANT NOTES:
+     - Congratulations! Your certificate and chain have been saved at:
+       /etc/letsencrypt/live/chicharronesdelabuelo.com/fullchain.pem
+       Your key file has been saved at:
+       /etc/letsencrypt/live/chicharronesdelabuelo.com/privkey.pem
+       Your cert will expire on 2019-11-03. To obtain a new or tweaked
+       version of this certificate in the future, simply run certbot again
+       with the "certonly" option. To non-interactively renew *all* of
+       your certificates, run "certbot renew"
+     - If you like Certbot, please consider supporting our work by:
+    
+       Donating to ISRG / Let's Encrypt:   https://letsencrypt.org/donate
+       Donating to EFF:                    https://eff.org/donate-le
 
 
 ### [Instalar wkhtmltopdf Ubuntu 16.04](https://youtu.be/47fFDLfBtKg)
