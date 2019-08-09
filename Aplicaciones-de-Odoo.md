@@ -6,7 +6,7 @@
 
 ## Cancelación de facturas
 
-https://www.odoo.com/forum/help-1/question/how-to-delete-an-invoice-after-validation-20831
+Fuente: [How to delete an invoice after validation?](https://www.odoo.com/forum/help-1/question/how-to-delete-an-invoice-after-validation-20831)
 
 1) At first you have to install a account_cancel module.
 
