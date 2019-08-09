@@ -6,6 +6,8 @@
 
 ## Cancelación de facturas
 
+Fuente (video): [Cómo modificar o eliminar una factura de cliente emitida con ERP ODOO](https://www.youtube.com/watch?v=qnMZCqNW3eg)
+
 Fuente: [How to delete an invoice after validation?](https://www.odoo.com/forum/help-1/question/how-to-delete-an-invoice-after-validation-20831)
 
 1) At first you have to install a account_cancel module.
