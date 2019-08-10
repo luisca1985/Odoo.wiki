@@ -1,6 +1,7 @@
 # Fuentes Importantes de Formación
 
 * [Cash Trainers](https://cashtrainers.com/videos-cash-trainers-youtube) 
+* [Dani Granero](https://www.youtube.com/user/danigran/videos)
 * [Odoo Tips](https://www.youtube.com/channel/UC9eF7-540NtmpPzhDPHgLBA/videos)
 
 # Constructor de Sitios Web
